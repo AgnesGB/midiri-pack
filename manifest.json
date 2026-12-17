@@ -1,0 +1,2103 @@
+{
+  "packVersion": "2026-12-17T20:17:54.353Z",
+  "minecraft": "1.20.1",
+  "loader": {
+    "type": "forge",
+    "version": "47.4.26"
+  },
+  "mods": [
+    {
+      "file": "ApothicAttributes-1.20.1-1.3.7.jar",
+      "sha512": "d0b7a9dac9e0d34cdec49afd9a3c9f5382dcfac69b18a7c7a600d4537cf2653368a00333389c8e7c9fdacf952e0e4f921464309e257a3dd992f1ba26f4ce6836",
+      "size": 227511,
+      "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/fwL9CWGd/ApothicAttributes-1.20.1-1.3.7.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "AttributeFix-Forge-1.20.1-21.0.4.jar",
+      "sha512": "a4f1431c3abb23d97ae6d742721fcc2d1d97b6f9e72e492cc13f2471b608614b8cbbde513fa0a6f8d002f27168130850bf358d405cd2120c979927d7e88fe3d3",
+      "size": 19471,
+      "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/Y42wjyly/AttributeFix-Forge-1.20.1-21.0.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "AutoLeveling-1.20-1.19b.jar",
+      "sha512": "cff289958aad3f7b95efcaa3e2c8b453905c685b936a825dbd0a20ed14f7f2047c2359fa0400d2fabdab00d2dc2857d55a2330afc04508a587dd42db34f7912c",
+      "size": 73258,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/AutoLeveling-1.20-1.19b.jar"
+    },
+    {
+      "file": "BetterThanMending-1.7.2.jar",
+      "sha512": "56b0e6e516a379f2ececaea88e1a7987e461f9e0a871cdedcf2ef95728cfe462b189b01614c3d7bf4d68102df04613a3c4f2a8735d9ff742164bad43b3fcc336",
+      "size": 5102,
+      "url": "https://cdn.modrinth.com/data/Lvv4SHrK/versions/AevspkdP/BetterThanMending-1.7.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "BetterTotemOfUndying-Forge-1.20.4-2.1.1.jar",
+      "sha512": "99f894b1969abf33f154ea9ade5b093e891041066bd09912b1c771701963b06920d249faa033e95462fc61e3af862c1b208a730de6eaef766e2072e06332334b",
+      "size": 247909,
+      "url": "https://cdn.modrinth.com/data/qRwFcI3W/versions/c5NR8bM1/BetterTotemOfUndying-Forge-1.20.4-2.1.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Bookshelf-Forge-1.20.1-20.2.13.jar",
+      "sha512": "1143753a001bccb3fc84c699cc93343f1941da9b7a63d3a3b8078808262b42962f8b10a2c16ed97a49c058865a6dbaa7e85a1e8842b95039d222f06ab4ee9509",
+      "size": 343962,
+      "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/tNwsir0K/Bookshelf-Forge-1.20.1-20.2.13.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Botania-1.20.1-455-FORGE.jar",
+      "sha512": "df85df26f3966fbf6b5f7ba15159625b31ce7efa5d73a0e3e1836597db92bf4913f417c642050f35706ad18ad675cf1829f92ea235efd8e2917dd3741598e17b",
+      "size": 12217470,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/Botania-1.20.1-455-FORGE.jar"
+    },
+    {
+      "file": "CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+      "sha512": "757e11d6bda175025b88688becd0e70fec8f00d50ee0861537968a79f1053853c4c8845ba62bb689b8734ec7f0c8c2f1029fb1daf897152337662bbc5b47c438",
+      "size": 241148,
+      "url": "https://cdn.modrinth.com/data/GkIc6rRo/versions/XWZQbKsr/CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Chimes-v2.1.1-1.20.1-Forge.jar",
+      "sha512": "f4ad56b55e58769a07497b5a8ead9d3a5d285ddaea4ecabc9b42e55ead3aca7efda6111a7f1198c0c7a4aadd885e9c65f73dfaa79939787c221a26c77eab09bb",
+      "size": 12479806,
+      "url": "https://cdn.modrinth.com/data/mjGOuygR/versions/3BBPocXc/Chimes-v2.1.1-1.20.1-Forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ColorfulSkies-1.20.1-1.1.2.jar",
+      "sha512": "7b0b68964626f6f5a590744320c30617e73c5642a64b0d2485289a7dc595e6e2d6c193636d3e56c385a870782040a7ad5f1acf3d027553351fd6eeee67b42ec3",
+      "size": 46774,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/ColorfulSkies-1.20.1-1.1.2.jar"
+    },
+    {
+      "file": "Controlling-forge-1.20.1-12.0.2.jar",
+      "sha512": "622aaf07a0f0f0fb7a96bd68fc52716b67e3e06547674207e7af4a26afebbfe5379b5553feef8b3258964ecd288844f0018be7848a5cb4b86de375a24470cac6",
+      "size": 115280,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/Controlling-forge-1.20.1-12.0.2.jar"
+    },
+    {
+      "file": "Corgilib-Forge-1.20.1-4.0.3.4.jar",
+      "sha512": "1c256d44dc4a80b37b747cc7ded2a12e4e6580e093b8a28fd5645bfe46d2d332ad2f84588900908e2c668ed42af44c036fe45401d5f22e1598745d5613cbb367",
+      "size": 360700,
+      "url": "https://cdn.modrinth.com/data/ziOp6EO8/versions/QQhzscay/Corgilib-Forge-1.20.1-4.0.3.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "CreateNumismatics-1.0.15 (Create 6.0.7+).jar",
+      "sha512": "af668d14a6c59044ab5b941848aea2144e985277b3dabeea12477b0927cf6bc9b786a23f4d7f4f37f76a2889951448d6315de801f34448ac00a8d7b22919bd94",
+      "size": 908705,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/CreateNumismatics-1.0.15_Create_6.0.7_.jar"
+    },
+    {
+      "file": "CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+      "sha512": "7f7c684a35020a0327e31f5521a363d1c29312a22839c69c5dbdf51d77428298dbd0ca685166c06d8426010448e777e087e141fef6b5093fd67cb73c4bd51f8a",
+      "size": 1158417,
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/IbFWHI5h/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Croptopia-1.20.1-FORGE-4.0.1.jar",
+      "sha512": "b19a26a80275a2346dc9ef601dfa766594e980a8ebcf0040937e903b9b50e1d0a6183531dedc927002979a6df86ea70e1feef58ee07e8841aa38557f91bc790d",
+      "size": 2155802,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/Croptopia-1.20.1-FORGE-4.0.1.jar"
+    },
+    {
+      "file": "Cuffed-1.20.1-1.3.9.jar",
+      "sha512": "33621cb6fa392e5da6d60b251536dbe7d4c6d6b161a45432406abcdd14daa76058a64ae6660a711c12a15ebf999057ad166956564fe2dcb3e17c20cb3fedda44",
+      "size": 854729,
+      "url": "https://cdn.modrinth.com/data/KrZm8J8s/versions/hUjoYYgk/Cuffed-1.20.1-1.3.9.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+      "sha512": "1d037fd49a9b80eecf2ed8e3b64178d1fbae7cc2a511813ab8b627479713e79a98af0896366e1ad2a3fa3f9849eab086166c1a27227f6d9370c2738132d859e6",
+      "size": 22474,
+      "url": "https://cdn.modrinth.com/data/qthuEuVy/versions/wPOb8yEG/CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
+      "sha512": "056bad1ce3c2260aad4a0abf7a8dc72b2fba589de72ca22da547392a4f1195c5d09f022d2e788480364546660fe1e5bc68308056a8aedb0e8d48f8c2ec5b3b35",
+      "size": 10873769,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar"
+    },
+    {
+      "file": "CustomPlayerModels-1.20-0.6.27a.jar",
+      "sha512": "ec0ae724e5cc58180f1203d0c155cecf5f362030bb445083d15abd4c1d09585e2000c68e7e074f78bd8416267e792f98322e551b09cd0e9bd0fbf94eb7cf9331",
+      "size": 2805930,
+      "url": "https://cdn.modrinth.com/data/h1E7sQNL/versions/BZZSHBbA/CustomPlayerModels-1.20-0.6.27a.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Delightful-1.20.1-3.8.1.jar",
+      "sha512": "040e79077bd590e5cca6ed2352b55d0c2d982c3823b898a9582f22defb79877e1abf9d69772ef41073c330f11a2ea0d3b9f1ed65c2ee3dff1aec083ac6176312",
+      "size": 1774007,
+      "url": "https://cdn.modrinth.com/data/JtSnhtNJ/versions/HbEQIqIu/Delightful-1.20.1-3.8.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+      "sha512": "2b4715538b2e78bd86fbd05ebd07b7da2c7fa00d6e9653f6fcfad7f1fc59edb495f54164a8e2a48ed97b1722388b11729221775d798c8de9e92fb73e07f01e14",
+      "size": 141744,
+      "url": "https://cdn.modrinth.com/data/OZBR5JT5/versions/4pRdDqEb/EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "EasyMagic-v8.0.1-1.20.1-Forge.jar",
+      "sha512": "ac4bc9cbca15e4b07361a84d90357e53edb0d9e336f16138b0644545061299c51c9b4af1554fac0e5f891021035b0bcd9e4b57c39ee9188324b6bca9d63cd90f",
+      "size": 115947,
+      "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/W2xPEG9I/EasyMagic-v8.0.1-1.20.1-Forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Emojiful-Forge-1.20.1-4.2.0.jar",
+      "sha512": "df643bfc3efd3cdca4084a23ab204e1d2004e5f305c55aec9d64d5907c380013d8ff44df7fcf3f06758c99c805104436468b0db270ea510bf3c10e507d9da5fd",
+      "size": 262412,
+      "url": "https://cdn.modrinth.com/data/72GXx2MO/versions/NFYwjzXZ/Emojiful-Forge-1.20.1-4.2.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ExplorersCompass-1.20.1-1.3.3-forge.jar",
+      "sha512": "a36e1de88eded95222ed6c0d938d52218f3177d9893cbf5fc8059f3ee9b2880700dab96727c26a9bd954341e7541a6a9292a3febf2867fbdce005b44a059c6c6",
+      "size": 155257,
+      "url": "https://cdn.modrinth.com/data/RV1qfVQ8/versions/JS0ehUbr/ExplorersCompass-1.20.1-1.3.3-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ExtremeSoundMuffler-3.51-forge-1.20.1.jar",
+      "sha512": "144a21b27d6ae4ea31c165c8bd7936df6cdf2822d8c20e727218ecedac3d2c685eeded405cd7e2a10ccaae090f435e86721aca566b35f81463f2c47edc0dcee9",
+      "size": 270331,
+      "url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/drxm9tKI/ExtremeSoundMuffler-3.51-forge-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "FarmersDelight-1.20.1-1.3.3.jar",
+      "sha512": "4fd7944ce995c3abb2f8e9e1e08ddc51b75057fc2c6d338c717ede1d1b4f4d69e787dc57f01533b83f6fa83691d91f91af4c5fbf4683dd6b828d10f1807928ac",
+      "size": 3311381,
+      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/UiX0eEUW/FarmersDelight-1.20.1-1.3.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "FlowerField-Forge-mc1.20.1-1.0.2.jar",
+      "sha512": "5f83d31819e917573ddd52a93a4737a1de28efc5b1405d77241b37bf4cba6a2a42d66b32f64ca1d3f080cc1aa3577c07da3bf8c79d97871c6f70437fb53c0d51",
+      "size": 11990,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/FlowerField-Forge-mc1.20.1-1.0.2.jar"
+    },
+    {
+      "file": "FramedBlocks-9.4.2.jar",
+      "sha512": "51229b5b63a2b631682a0702a8525bdf54e53a1ecb6410331086073aa058040cde9724304cf29bce08583bebdd0c2eb6f103cd192fc10b2f246d19af05701fc5",
+      "size": 4251277,
+      "url": "https://cdn.modrinth.com/data/wbgfS34j/versions/7rttes4D/FramedBlocks-9.4.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "IAS-9.0.8+1.20.1-forge.jar",
+      "sha512": "6970ecad939af997005d195d28533561f59d9dc2d0bbf823d8283e249584c94f735ecfa264252fd6b11a4441b92c29f8daf41c85d2d56a050654ac0d644bc4cf",
+      "size": 321450,
+      "url": "https://cdn.modrinth.com/data/cudtvDnd/versions/abrqjDH5/IAS-9.0.8%2B1.20.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "IBEEditor-1.20-2.2.8-forge (NA).jar",
+      "sha512": "29bbb38a7b2cb3cc011f9170150979bf8987b01df0d62f6ecb634db54832a58a66623edddf9e6c67a744403899943bed2591c29001c1e9c0eb31bb4cbab776bf",
+      "size": 974923,
+      "url": "https://cdn.modrinth.com/data/E9sX1ncV/versions/Xt1HBBDl/IBEEditor-1.20-2.2.8-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Icarus-Forge-2.12.0 (Common Net - Resourceful Config - Sparkweave - Trinkets).jar",
+      "sha512": "5c53a3605d0c9bc29083b96cc1640e823b3e1b3666b24c5bd2f9820506a81a43d701afe1b04a92cc9aa889c576f5139a0228f18fa92ec1b56e5c8d620727f04d",
+      "size": 355977,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/Icarus-Forge-2.12.0_Common_Net_-_Resourceful_Config_-_Sparkweave_-_Trinkets_.jar"
+    },
+    {
+      "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "sha512": "8fab0605880f6b3875dc6d9d7bc8d69612a3e61a0bfc5adeac3240248715042f04885a09bc4d29383ab809cfc536dff84c6150af56ebd8f08128a1c42909c323",
+      "size": 532063,
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+      "sha512": "fdb52fb1faf5522c97820480e436216114c931672d3b0ff1c26c64a5bfd350d3599df31dcb14a5dba49236d8fac3d99b4bb96b0a84d55443e282754d687536f7",
+      "size": 12129396,
+      "url": "https://cdn.modrinth.com/data/tIm2nV03/versions/WUzj4tgJ/ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Jade-1.20.1-Forge-11.13.3.jar",
+      "sha512": "72025c4ad6d26522bafe3d5d6ac9d4702c006a868312cb34df8a7a2398a4618205839607b129c167fd176e58cb7655f08e3afbf1993925c80d4fcc559c45a037",
+      "size": 553487,
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "L_Enders_Cataclysm-3.16.jar",
+      "sha512": "772ea9def8393a8376b332af5199844281f7f272fec1a73b28b9b477dc574d6820b541aac1cde6801b5cac05dfa4e622d2ab49c02c1e21acc9550a58ec5eadc6",
+      "size": 127993805,
+      "url": "https://cdn.modrinth.com/data/46KJle7n/versions/NvvXful4/L_Enders_Cataclysm-3.16.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "MOAdecor BATH 1.20.1.jar",
+      "sha512": "6f7c4da32de3563cb4d1ffda743d4741e2498278c5f8f4e239ea0b526dc463a7cc9f6401b2488477b2c9365b107b624b108b2afcefe8660290908c754c77f2b4",
+      "size": 1196202,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/MOAdecor_BATH_1.20.1.jar"
+    },
+    {
+      "file": "MOAdecor GARDEN 1.20.1.jar",
+      "sha512": "45cc2393ca05867aabf1e3b52697a96fee51f17b83f85a832d0609d3b6451baa00a4d6e35f5899891573064464d774ab61163a93a87f0e14ad582ef5c5f2afc7",
+      "size": 1206143,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/MOAdecor_GARDEN_1.20.1.jar"
+    },
+    {
+      "file": "MOAdecor SCIENCE 1.20.1.jar",
+      "sha512": "3169b80a8042413882eb3ee0ee4d61f501ab67bee3c392875608b4bcc554a6fb09cda2caa74954ba7735ffe51c7e1f46bab5b9f87baa0d081400011f3ce5f9ec",
+      "size": 1040771,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/MOAdecor_SCIENCE_1.20.1.jar"
+    },
+    {
+      "file": "MOAdecor TOYS 1.20.1.jar",
+      "sha512": "37bcc10252d27b210cb25431ebbd57f1dde7b3c59e29d4c6e1b538fede8b558a8b585041c54fbc8d33e457f54038afe5768cbc789e49a5d6a0e288e2b31a89d0",
+      "size": 1119976,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/MOAdecor_TOYS_1.20.1.jar"
+    },
+    {
+      "file": "Mantle-1.20.1-1.11.104.jar",
+      "sha512": "4b05eb01769d3cc299dbfc94c2d4f8d76192e839b53bf83109dd5e72d0dae67f188ffcdefb4683b073fc78fc19e86d84e04023f6ad7542e628817fabacf6db78",
+      "size": 1625005,
+      "url": "https://cdn.modrinth.com/data/Cg6Uc79H/versions/SOJzuYxC/Mantle-1.20.1-1.11.104.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "sha512": "a3bb0272c0a1a3be9250dfee030bb8f86217fa6a32bd534be8c940fdd8c466c800c2df85874877983ced36ecfc28c8ced6c0d42107c1ab621385b4be9a7c65eb",
+      "size": 76237,
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "NaturesCompass-1.20.1-1.11.2-forge.jar",
+      "sha512": "7a2a9e9e91f9d2093d94c42ed056bca4048f39ba45b233415b6d1874986b5848a82826873ccc2b38abccbdf5652f2e217482354c66434ed1b93df8971cb0bea3",
+      "size": 215119,
+      "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/Og40jCNX/NaturesCompass-1.20.1-1.11.2-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Oh-The-Biomes-Weve-Gone-Forge-1.6.3.jar",
+      "sha512": "52e9d7e5b4d9b890f0562858d1095d0ba3399f7c71b0d72635d706f729e829a6d35c75123d5b7c1251644843d46657fea9464022d0ee66d05076ea3ab8a9a411",
+      "size": 18679816,
+      "url": "https://cdn.modrinth.com/data/NTi7d3Xc/versions/y8Ji3nBC/Oh-The-Biomes-Weve-Gone-Forge-1.6.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Oh-The-Trees-Youll-Grow-forge-1.20.1-1.3.13 (BGY).jar",
+      "sha512": "9da53f514d6119642bc633130b9d6d7c08d53dd71226c15d750f9f9f9d1e09de0d19553fe77c34b90a9ef5b7f3ee992b7b3d1d015f7bae1d63872dce589e8018",
+      "size": 129454,
+      "url": "https://cdn.modrinth.com/data/g8NOG5OR/versions/9kFsRFcf/Oh-The-Trees-Youll-Grow-forge-1.20.1-1.3.13.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Oh-The-Trees-Youll-Grow-forge-1.20.1-1.3.13.jar",
+      "sha512": "9da53f514d6119642bc633130b9d6d7c08d53dd71226c15d750f9f9f9d1e09de0d19553fe77c34b90a9ef5b7f3ee992b7b3d1d015f7bae1d63872dce589e8018",
+      "size": 129454,
+      "url": "https://cdn.modrinth.com/data/g8NOG5OR/versions/9kFsRFcf/Oh-The-Trees-Youll-Grow-forge-1.20.1-1.3.13.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Pehkui-3.8.2+1.20.1-forge.jar",
+      "sha512": "e4660f0b5af6bfe2902ab39a6fbfa911856e0567bffc47842b482731da373afa4424b9e7cf47c61a0c2107445520475053709a6671d9eb4b7f4b55597729af3f",
+      "size": 671605,
+      "url": "https://cdn.modrinth.com/data/t5W7Jfwy/versions/SQpqSgAE/Pehkui-3.8.2%2B1.20.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "sha512": "26ec9d4f4ff24a3e708f5485e40149214df76734af90848429bc7cedf397230a8e7b8b11aa21f11e50ea2987c862f09186ecd1b55b7ded31c5c99d661ede686a",
+      "size": 5298162,
+      "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/fUdn8MeF/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ProjectE-1.20.1-PE1.0.1.jar",
+      "sha512": "e9e1f01b227b0e001d8ed8cd6060e4bdda99ec7caa18f1e0f226dc79bf2c6ad5925a57d13d3459223a5ab717e2dbcbaa3d183fc79dfcce0c60bbc43e241ce084",
+      "size": 2257347,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/ProjectE-1.20.1-PE1.0.1.jar"
+    },
+    {
+      "file": "RegionsUnexploredForge-0.5.6+1.20.1.jar",
+      "sha512": "49a271bcea07975736dc40eb33af75ee0e36b7262d51be0f19a4b8aae5a2421532664a18111c309d5b8b897fe38f5ffd84bff19d8e654cf7b9b4b0bd20a07443",
+      "size": 5726781,
+      "url": "https://cdn.modrinth.com/data/Tkikq67H/versions/XTrgsfIB/RegionsUnexploredForge-0.5.6%2B1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ScorchedGuns-0.5.5-1.20.1.jar",
+      "sha512": "d7fb829be196f3ca2d40ec8ce75bc3bafce61c727b5e73538efc1d14d6620571f969ee63935d34f101ac0e60190136fe3e7908e05b898687631cf2a3ee2a42e6",
+      "size": 19173074,
+      "url": "https://cdn.modrinth.com/data/lDzXAiqs/versions/A57yER99/ScorchedGuns-0.5.5-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Searchables-forge-1.20.1-1.0.3.jar",
+      "sha512": "35ca37665b72dce28b76406441a2040cda96fb2945fa1473d0373806fdbaeedf877ea55957768224d23de199649f8b5ed1f66a314fdc86be462369bdeac4a267",
+      "size": 77732,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/Searchables-forge-1.20.1-1.0.3.jar"
+    },
+    {
+      "file": "SecurityCraft v1.10.0.1.jar",
+      "sha512": "1890516f36604a123125f8565faff1a90fa13aea7f9d6fb00dde21aa8318992dc7e9f9de971d11f7767916193f8dc2d41ac629ded16e77d73a7b769807b952fe",
+      "size": 4648724,
+      "url": "https://cdn.modrinth.com/data/v8jzRtAt/versions/KdmbFCxl/%5B1.20.1%5D%20SecurityCraft%20v1.10.0.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "SimpleLogin-1.20.1-1.0.2-all.jar",
+      "sha512": "2fb9e461230c02fa6687de632528fc62934772e6b3993ad3f8c4a128c4e50d41c287494acb96132ac561d21684db657ce528d3f365378046f2b09a39267b8f07",
+      "size": 99700,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/SimpleLogin-1.20.1-1.0.2-all.jar"
+    },
+    {
+      "file": "SimpleRPC-4.1.0+hotfix.1.jar",
+      "sha512": "9d789f0c13216399ae7b66b45b25012d43ee3107230ec87a079f360bdc6842ba50b219cc39a9ed7355fa864ee11ebbeee3ac726cfedc727e8802a1c83b7e6266",
+      "size": 714318,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/SimpleRPC-4.1.0_hotfix.1.jar"
+    },
+    {
+      "file": "StorageDrawers-1.20.1-12.9.14.jar",
+      "sha512": "7aa8005cc3e761d9dfbd3efd3942be9510c1726ab219ad2faefd15d9956276d459afb9081198446b27a3a145adb396e0bbe457d11ea980783f3cb37acc066216",
+      "size": 950686,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/StorageDrawers-1.20.1-12.9.14.jar"
+    },
+    {
+      "file": "TConstruct-1.20.1-3.11.2.166.jar",
+      "sha512": "69da7399162b4de18b3eedf701f6013727ec4ae14b1b746265513bea6c4e88ad64ccb1187d3abca2387aafd37a91c21c56ce9b6fa7b0c26df17dfc1ac8d6a916",
+      "size": 21572031,
+      "url": "https://cdn.modrinth.com/data/rxIIYO6c/versions/kJ9LD194/TConstruct-1.20.1-3.11.2.166.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "sha512": "ef0c98e3d652f420a08a8d4205661ecb61c990ff19fabe04b9a0334b6a1bc671079dde74199a847e25df96f2a8262a35f37a0fca3c8fec95f7139074734ff8f5",
+      "size": 107532,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/TerraBlender-forge-1.20.1-3.0.1.10.jar"
+    },
+    {
+      "file": "TravelersTitles-1.20-Forge-4.0.2.jar",
+      "sha512": "7cafbfc39305f3e384468db674e350118950201ba4d22b66ed95516a335aaad04765ae1e693b223c6c5beba404fc7411e9f78b4f962d7d9e51407b55233375a4",
+      "size": 228191,
+      "url": "https://cdn.modrinth.com/data/JtifUr64/versions/oUSK4sOQ/TravelersTitles-1.20-Forge-4.0.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "VanillaAIOTs-1.20.1-3.0.9.jar",
+      "sha512": "58af76b58b6a3027d33b6399d590506a6d7c6be006742d4f8788007c125925cbb96530c5c64126f65b19c6f5cbed35de354137bd2ca59ac0211f400e28f556de",
+      "size": 133778,
+      "url": "https://cdn.modrinth.com/data/WN2YCymY/versions/TLR9ImvH/VanillaAIOTs-1.20.1-3.0.9.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "XaerosWorldMap_1.39.9_Forge_1.20.jar",
+      "sha512": "ec9b4925125fd7438ee30e69683c842558c7f3f3743d76bbed0ef003e1761ad70ba260cce9b93dbc8e9e8fa7c9d36ce6b91c48fb499ca5b913222e0f405e648a",
+      "size": 948532,
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/yCVWJ9aK/XaerosWorldMap_1.39.9_Forge_1.20.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "Xaeros_Minimap_25.2.6_Forge_1.20.jar",
+      "sha512": "ae2a620829fdbdc1135a543607057c20dab971bba0e955e52abfaa3c1b91bd70f6575d48c831886436393c3c7af50c6c9857953ab8b4540292aa9e9c446fdffa",
+      "size": 1704662,
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/k73HMiDN/Xaeros_Minimap_25.2.6_Forge_1.20.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Client] BetterPingDisplay-1.20.1-1.1.jar",
+      "sha512": "dce676dd2ad95dc0ed1d4d5ebdbdc65880d8654a457c8e9e37c560ee985806b12f7f7503fb332a6873bc69059be6587635d037cb9160838e8f93218e1e7c6e20",
+      "size": 15889,
+      "url": "https://cdn.modrinth.com/data/ZvaHbwoZ/versions/jXuIS25Y/BetterPingDisplay-1.20.1-1.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Client] MyServerIsCompatible-1.20-1.0.jar",
+      "sha512": "fb87751a60e48579d6f9bb117d459c6dc157c87fe71c8e2bc088ba859ff2725112b5330d4c3d4c1ab2d29073a0c2668edcd6b6f547a9666b284b022616bf99cf",
+      "size": 3482,
+      "url": "https://cdn.modrinth.com/data/13qq15Cg/versions/7jEatFH8/MyServerIsCompatible-1.20-1.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Client] WorldEditCUI-1.20+01.jar",
+      "sha512": "72d5eb0bdb2fdb21b5a19a65208fc07f8e92c32976b614e5b293677e0801fdc42a01d10e82345f63fec5a89f21b016c077dd98ef94d7c56c7a83a9114cdf3630",
+      "size": 168681,
+      "url": "https://cdn.modrinth.com/data/lOELapP1/versions/SRJCpmta/WorldEditCUI-1.20%2B01.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Client] betterfpsdist-1.20.1-6.0.jar",
+      "sha512": "8fba115479ebd78f192bd35ba101bd7e81221982157cb79086e3b9c8acdcabc2ddbbb504e4aa0d4dd2fddb10572adf7ffa96d5b446fb9f8c414263fd37faea5c",
+      "size": 19917,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Client_betterfpsdist-1.20.1-6.0.jar"
+    },
+    {
+      "file": "[Client] bobby-1.20.1_v5.0.1.jar",
+      "sha512": "0636718707ff0744052b967ea03f1b7494f757675069d5c26db408ad069ef48bc19cc9977db14619866aef8869657411387b1bb3936bf4ed03eb9ae0feb5c3ad",
+      "size": 86682,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Client_bobby-1.20.1_v5.0.1.jar"
+    },
+    {
+      "file": "[Client] embeddium-0.3.31+mc1.20.1.jar",
+      "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+      "size": 1320675,
+      "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Client] sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+      "sha512": "b8527199be5a8b4bc758a4f320586b5886e6ff657718f52d464386b1e3c695d7bfe644e2ef9487a869c93c0866818995ecd47b9e1a19054929242682e37f58b7",
+      "size": 511601,
+      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/I156ee3A/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Client] sodiumextras-forge-1.0.7-1.20.1.jar",
+      "sha512": "47f298943079eb6b8f5222cbb093fec0c29c86a6f68e8000545059d64ff5c4cbf76fa774565a0d4d89d1fb0a278b62292f7619fb818e4fdfd9f01a637e7fcbfb",
+      "size": 438540,
+      "url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/VNFB2Vgv/sodiumextras-forge-1.0.7-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Client] sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+      "sha512": "20b11f1582df3df3d351e0cffcfc8b97453e2d73164fbad46d3f4eb960cab57d8f708d84b818782ef019d5cd9494ce001161f753623680516a191d6f510ebb79",
+      "size": 443978,
+      "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/d0EFLitO/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Client] sodiumoptionsmodcompat-forge-1.0.0-1.20.1.jar",
+      "sha512": "f4f01c582d4324a8aa820cb5b61ea83f2241a15a29242b04544612967a7bc733ea92737b1892c9045e1c6c6a84d4c0a6d5ee760e82307d26ce4a468bbaacd08a",
+      "size": 181056,
+      "url": "https://cdn.modrinth.com/data/Yg1VT27P/versions/PS8WDZSu/sodiumoptionsmodcompat-forge-1.0.0-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] CTM-1.20.1-1.1.10.jar",
+      "sha512": "0404c49305b8ded5c9a27e9b631dcdad83269a4d321501a0d28b36b0857df8524c11ab78c5566d076993993cb737a46f44f077ca17e5b6bf9a1cbb43b58a7839",
+      "size": 243895,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_CTM-1.20.1-1.1.10.jar"
+    },
+    {
+      "file": "[Dependencia] CraterLib-Forge-1.20-3.1.1.jar",
+      "sha512": "5e7f11ee4105438557d8ccb553acd320f1344c45e9a3032d3e33d46dbd888bb53ffbb6578def26018d8d46f9e1f8863960b583f68c5498585b0e684bbe5c771e",
+      "size": 1353606,
+      "url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/smz4VEFs/CraterLib-Forge-1.20-3.1.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] EpheroLib-1.20.1-FORGE-1.2.0.jar",
+      "sha512": "236c34e058b12f8cce947b20d906d5f7c628c47cb98b56d7613622251867b2477974cecbe58ae71f74149c06b0cc3024984430485e469636de42ae1da71a4abb",
+      "size": 756864,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_EpheroLib-1.20.1-FORGE-1.2.0.jar"
+    },
+    {
+      "file": "[Dependencia] Lazr's Lib-1.20-1.1.1.jar",
+      "sha512": "0a0c7fdf0ab5e9715c8823a42081f2ec095287a01e7b1e575f08ba8b314423eb4dcebfc1775fcddc4392337b779bd9c1d34cba44eb47da22279c6de3def2c70e",
+      "size": 120029,
+      "url": "https://cdn.modrinth.com/data/hOqZCnXu/versions/vyEgTAmT/Lazr%27s%20Lib-1.20-1.1.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] LibX-1.20.1-5.0.12.jar",
+      "sha512": "266d59d4c48c62c06a1e3d5a7a964ccdacdb07bec5d3523e69c6a7391c223bf52a9db8a792bb0b4cd0d463bc4dc45d1e187572b7f38a241d3661e127f8befd82",
+      "size": 1253011,
+      "url": "https://cdn.modrinth.com/data/qEH6GYul/versions/Lc0q4GAj/LibX-1.20.1-5.0.12.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] Patchouli-1.20.1-85-FORGE.jar",
+      "sha512": "15aedda4efcc553d5e3c83aa867b62554bc2fab298b43f55ed324e10507a3605f0ec2c59c01476e6d80b2a49275ef080142e43a6e663f9463b62f520960fc203",
+      "size": 642732,
+      "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] Placebo-1.20.1-8.6.3.jar",
+      "sha512": "c23990465e26336f476c3b05a897bcf0c8660ae7338756b325f6bf81d0dee34b609474c62293f394acac818637ab03f92c776d104c8b8e86f3786395f5c4d623",
+      "size": 282474,
+      "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] PuzzlesLib-v8.1.32-1.20.1-Forge.jar",
+      "sha512": "f6420b4884583727ee66d7410ce5ad3ce2a5fd9aed49700ea4bba1fd944a4b63d2d3f15a3d0d64afa2ec1aa261f8ef52b6277712c7d19e6dd31ff9d9360f05ae",
+      "size": 1342204,
+      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/YFZdsqXl/PuzzlesLib-v8.1.32-1.20.1-Forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] SimplyTooltips-forge-0.1.3.jar",
+      "sha512": "ce035a0f52c6f1ebe727d460a35df723af78b22f7efc9eb48b8744509a8189626dd5a4527776118885a52e3c869b9dcea1fd803a1a5badddb24ba050a90ba824",
+      "size": 5219375,
+      "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/84h0ngfk/SimplyTooltips-forge-0.1.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] SmartBrainLib-forge-1.20.1-1.15.jar",
+      "sha512": "d54142e8c8b28fe3ce5399e416df7d4a1fa1d6bb18aff66c6029bc6201dd64028539b72d0a42081a7e248b798f64ffac35f79641053249f31c0d4dac1cd28eff",
+      "size": 362338,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_SmartBrainLib-forge-1.20.1-1.15.jar"
+    },
+    {
+      "file": "[Dependencia] YungsApi-1.20-Forge-4.0.6.jar",
+      "sha512": "7d83d94a90e55a712f6508485c044ff202916e9b9b9166b75177cb8f2eb919543bbbe1547d11c41cfd4763820f934235f47c0b26dd9e89bc1030954afa9fb889",
+      "size": 370524,
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] architectury-9.2.14-forge.jar",
+      "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7",
+      "size": 580602,
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] azurelib-neo-1.20.1-3.1.10.jar",
+      "sha512": "c2919cbcfd98f7bd3c9c8a61ab275f328a135ae0e73b3e0ac6a366033d4e5218a11e520d722240627b7cca3a3cdc5e49a69a1165ba07d0f5017d1f40f3ce5c97",
+      "size": 1060145,
+      "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/xMdsbFvi/azurelib-neo-1.20.1-3.1.10.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] balm-forge-1.20.1-7.3.34-all.jar",
+      "sha512": "33d630e03cb00635f2a92990f9bc9671559dfdd76a069ead63b58d46f7859b8d8736f7703cfbd42527c83c9b11d4d03d22d73af2991d7dd009e423dd5280f41c",
+      "size": 597277,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_balm-forge-1.20.1-7.3.34-all.jar"
+    },
+    {
+      "file": "[Dependencia] collective-1.20.1-8.3.jar",
+      "sha512": "11263db68965bd7d727284ecfd84047d0085c647af1aa8903896946515742ae5ced21cf3b46497dcf5e35ff1f0db646dad2bc330b9c3997cf75b304d34e4f745",
+      "size": 657310,
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/P0uRrvF9/collective-1.20.1-8.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] cupboard-1.20.1-3.7.jar",
+      "sha512": "ca4d311919f9e8e059b8db7fccf94091c2407a0121c98320df825f75bdad8151d63b5e3dc6e011e157106e89f53fbc6af4838af7fdba2a562863134a0c65f4ea",
+      "size": 31643,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_cupboard-1.20.1-3.7.jar"
+    },
+    {
+      "file": "[Dependencia] deltaboxlib-forge-2.2.0+1.20.1.jar",
+      "sha512": "d2ee80e90bf25819dcf0ff03940c9134bca03e74405da1595bcb1c2a12c4c52a595dab203e63082f521c434519db6125d9dc2512b6e4434ceff72508566af88e",
+      "size": 804529,
+      "url": "https://cdn.modrinth.com/data/FDGHOWuC/versions/vpF66nb3/deltaboxlib-forge-2.2.0%2B1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] familiarslib-1.20.1-1.6.jar",
+      "sha512": "412a4382586bc687478e98701d1bacd8f33c7a56f5f0f000b915ccdf3a5277457c00159d8dbea455456630fec5ebb99778cb052c150d75f533606809d5f83c99",
+      "size": 336013,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_familiarslib-1.20.1-1.6.jar"
+    },
+    {
+      "file": "[Dependencia] ferritecore-6.0.1-forge.jar",
+      "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+      "size": 123034,
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] forge-runiclib-1.20.1-4.3.7.jar",
+      "sha512": "08c474bdd7ee714fefc0d718691bf0dc05e29b6f7d5bc1d07ce61ea06c699e2b0490b48cbfc5d090256cdb7182e155b4c9aa2d1793b77d2d56ebbf66fc6da0f3",
+      "size": 134746,
+      "url": "https://cdn.modrinth.com/data/mk0Htq87/versions/8ljWbQsS/forge-runiclib-1.20.1-4.3.7.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] framework-forge-1.20.1-0.8.0.jar",
+      "sha512": "489320e5e5496a569b5c05e5b0b37c6a688f7d2166f42f88588fe433664a035d2ea8a6d270b32aa26a1018302c9066b88b39104507919800954b58d20ff850d7",
+      "size": 383868,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_framework-forge-1.20.1-0.8.0.jar"
+    },
+    {
+      "file": "[Dependencia] ftb-library-forge-2001.2.10.jar",
+      "sha512": "4238fab05d4fd6406f77e4b032e3a38d7d29e08681d4082538acc33a885ef51e7443c45e120cd48b86f830ca28dae928b0199bd79590d231fc9bda172bcb3d05",
+      "size": 791875,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_ftb-library-forge-2001.2.10.jar"
+    },
+    {
+      "file": "[Dependencia] gtbcs_spell_lib-1.3.0-1.20.1.jar",
+      "sha512": "73f633c36bd4c89fcfe1bf2edf7fe4111208938225df4a39db574f8aae9b3d23c2730ac947e5bade058fcca592da9ff6462e789938bb1a5a3cef836671ddb86f",
+      "size": 91258,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_gtbcs_spell_lib-1.3.0-1.20.1.jar"
+    },
+    {
+      "file": "[Dependencia] illageandspillagerespillaged-1.2.8.jar",
+      "sha512": "b60abe2ee3ed2581020f76a11dc40620f57401be248e6c53820a9f04d6bbdb75704ac7cf972a31d890ebafc231c58120b851c8936cd1d6236ec9cc1d7329cea6",
+      "size": 33578108,
+      "url": "https://cdn.modrinth.com/data/kLoMCc4b/versions/90YOIp4K/illageandspillagerespillaged-1.2.8.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] irons_lib-1.20.1-1.0.2.jar",
+      "sha512": "c3aabab6b8f674270411a286f86605bfb50f752ea22e38e25aabb1ac127c6c09a60119d4bc18282ef03280406e41d170390e9cc1d63a1b84e4f89e6396b4f3d7",
+      "size": 392806,
+      "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/FPYSRrdq/irons_lib-1.20.1-1.0.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] knightlib-forge-1.20.1-1.4.3.jar",
+      "sha512": "1b90a38eca75529d6cc0781f5611547c5162af6e93c4e9c32f2fbe65ba36e85bf79f8b50ca63a42b15f70c26262db57a403f7f4c25aebd69a516530d5ed0934d",
+      "size": 252744,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_knightlib-forge-1.20.1-1.4.3.jar"
+    },
+    {
+      "file": "[Dependencia] konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "sha512": "df79a0c64da14ca2b27dc04a72d85ce5c8e7c498e7b72da4d7bfddd592bb4bac165e70afe33fac97446e4996fffd8003350df07ede2a77233dddec77b8ff0ee7",
+      "size": 625185,
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/skYziQQL/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] kotlinforforge-4.11.0-all.jar",
+      "sha512": "d72707078f0c4fde78981c638ca976722f22a64ce74bdb489258790fe9886d763a7b1e0dfbc5429ddd3105d8a65d177f06242dfb1457e219e56c70dd3e8cbf2c",
+      "size": 7193768,
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/hmeyC41q/kotlinforforge-4.11.0-all.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] letsdo-API-forge-1.2.15-forge.jar",
+      "sha512": "36bb6b923d7f4c774372eb90e81bbdf43c6629cbb4e38d4439575175b4ac197bf218c4d64b3595ff92735ed8943269a7891cf24c8c10f4e3d55269d8d7cf5c2c",
+      "size": 1440591,
+      "url": "https://cdn.modrinth.com/data/4XJZeZbM/versions/uEaTMht9/letsdo-API-forge-1.2.15-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] libraryferret-forge-1.20.1-4.0.0.jar",
+      "sha512": "0b7e2e52459fc72f2f952918708dade810616b62d18da1c9e9153aac0129f3522bbb80617bbd7d8e0654773ccbb73919a93f57849e97dbd74a52bea8bfc222e1",
+      "size": 190536,
+      "url": "https://cdn.modrinth.com/data/DOB2l4oJ/versions/E1ahHWwg/libraryferret-forge-1.20.1-4.0.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] lionfishapi-2.8.jar",
+      "sha512": "6f114eca28002095b6c106effb6311754186b20fe40122778f45087d8e8d0b2395fed110cc471e38fc5d3fc1e5383551eb64fd6bf9a8f33345055acc3d9cfb36",
+      "size": 122525,
+      "url": "https://cdn.modrinth.com/data/FoVacERa/versions/h1YW5QgP/lionfishapi-2.8.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] modonomicon-1.20.1-forge-1.79.3.jar",
+      "sha512": "c316dc1e00943f6916410fe43756d7198f87d699ec5c859f35f4f5b1755d7b62b1877a36a30be15c09fe9c00173fa1b396ac4124e1d47e3e0088d1838464e03e",
+      "size": 2239688,
+      "url": "https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] moonlight-1.20-2.16.34-forge.jar",
+      "sha512": "a83c960d783314f1d423a16225f92835429e1276ae0549698cf3560afae8ba05a0c54694e048d3fc05188216414fb268838992e480648e1e568e58c29eb995da",
+      "size": 1419416,
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/43kjMXMx/moonlight-1.20-2.16.34-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] obscure_api-18.jar",
+      "sha512": "c266efd30b8814166b457e421517c1afebdab1b3406d863acc894e778287482c2b0e63133d7fdf05c5758c480f65c008b70e6f67f82eac22c8dbb4dce5b369ce",
+      "size": 1128392,
+      "url": "https://cdn.modrinth.com/data/fU7jbFHc/versions/7sZmDObM/obscure_api-18.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha512": "cb9f6a3aaa943823a85fdd716ddb3c7623af2b3520926c3a98d170c52d31908894808fb61c52bea39bae622dbab59d50b4bad56f7ca0533a9c3350d412c33729",
+      "size": 181437,
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] rhino-forge-2001.2.3-build.10.jar",
+      "sha512": "4eb6a635f3eff3baa158539bd55344421cf69b15e28f7da8bf55f370a11c071f3525063a6f81b67fbfca550ad8aaab7e6208df87f65ca6ed2851edd46f032b58",
+      "size": 1798244,
+      "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] sophisticatedcore-1.20.1-1.5.42.2509.jar",
+      "sha512": "89f06613d05c3deb20ee1a12796d15e996343955882fabb3a11c3373702cca102b95a5223ca42fc453dc44ab02bfa3f0232327fcd277ae5fb6ad0d05aa3f07a7",
+      "size": 1786642,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Dependencia_sophisticatedcore-1.20.1-1.5.42.2509.jar"
+    },
+    {
+      "file": "[Dependencia] structure_gel-1.20.1-2.16.2.jar",
+      "sha512": "643f7ae81418e2a473824f35dc06df357a16e17ae1dd0f4c6dd00958aebacc83fb15386240d4767b6ad41d6b89735778bb564080ce6174a0a374f9ac63f9ced8",
+      "size": 966028,
+      "url": "https://cdn.modrinth.com/data/T8TGycIQ/versions/xavY0MZc/structure_gel-1.20.1-2.16.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+      "sha512": "476595aacc7c66a0cf7bcd56143975122ea54ae4c5b61a232d3b0b9b1e3c013575efcc05de31a5d2c4e129542bfd8ae255a25d1486a4e08961cc4a303940fd19",
+      "size": 206584,
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Dependencia] supermartijn642corelib-1.1.21-forge-mc1.20.1.jar",
+      "sha512": "3e96e92e60dff9a663191bcddd22af55e6df0a89a9aa7594b34cda43bbf858ba086e408dbbfe3cf40978c8449fe5cf88276aec17ac922569bdab13c7ceced688",
+      "size": 554977,
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/2vPGeoPe/supermartijn642corelib-1.1.21-forge-mc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Modificado] refinedstorage-1.12.4 (NA).jar",
+      "sha512": "30ec6f7648becc21bb560186a9545b2a8e8d5d1a6e042ad1459cf6e1b2a717f7008d2e4d8d500f9dbd3ef06b686b98506f74d153aae6fd7b48b43d0ef75a06a1",
+      "size": 3214511,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Modificado_refinedstorage-1.12.4_NA_.jar"
+    },
+    {
+      "file": "[Modificado] simplyswords-1.56.0-1.20.1 (Architectury - Fzzy).jar",
+      "sha512": "83b3ba1b2c136226f1125875cf3deb0204c9216391e531301d364154321f7a9e1e6ec80975177452e2f640f0701243e69269fd636520bbbf1980bf00125f8873",
+      "size": 15227584,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Modificado_simplyswords-1.56.0-1.20.1_Architectury_-_Fzzy_.jar"
+    },
+    {
+      "file": "[Optim] BadOptimizations-2.4.1-1.20.1.jar",
+      "sha512": "5e02d9c5a5bc3dccfccbfac4809cda4eb755c015060063b696e92568e0be3d8354a01f6ac5dae99bd27111b7e20bb680512287119459ad069dcf3e7d17cace0f",
+      "size": 460234,
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/DIugITgU/BadOptimizations-2.4.1-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "[Optim] alltheleaks-1.1.4+1.20.1-forge.jar",
+      "sha512": "a6f67e496db89c35ae1f63dc7adbc2090b28fa4da9e2a30ebb50e154cec1b36caa27f5e56f879c00417725ca39ca56e67b9a852bfede65360b3c38260cbf4e1f",
+      "size": 1274164,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Optim_alltheleaks-1.1.4_1.20.1-forge.jar"
+    },
+    {
+      "file": "[Optim] bocchium-1.20.1-0.0.3.jar",
+      "sha512": "2c3c3e66b6703f49d7b878966dc1523618c7bf31e10ac30ae18caea12b094256085d4b8867bd147893b2aa4be18c49aaad0b82da2341f54a1f74a0ac14a4da9b",
+      "size": 10201,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Optim_bocchium-1.20.1-0.0.3.jar"
+    },
+    {
+      "file": "[Optim] etched-3.0.4.jar",
+      "sha512": "7986bd1e4cb92e029b5923998c49306586bdefde5df7924f660d5390a2215b7405befaff248a68c5a434b8952060788a810c6052cb05c8a1e61a8a2444e7e043",
+      "size": 611496,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/_Optim_etched-3.0.4.jar"
+    },
+    {
+      "file": "[Server] observable-4.4.1.jar",
+      "sha512": "dbe22ce27eac91179b6e314cb497da402e27438e2d8e831ddc37a9b289623145248fc153bf1c4cf36710fef7351cf20fbd0d76fc38396697f0da39c5983e1fba",
+      "size": 473368,
+      "url": "https://cdn.modrinth.com/data/VYRu7qmG/versions/66z4rv38/observable-4.4.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "abyssal_decor-0.11.0-forge-1.20.1.jar",
+      "sha512": "d9d29934a8a72ede9d37ae13e536c7760ab2fe5f502c21339e5c9393be9337e1f71f091fcd1ac2269d21d22934fdc000ee93ca0b6bce849d12f51c01d04a1395",
+      "size": 11280208,
+      "url": "https://cdn.modrinth.com/data/dzmhUvoY/versions/95v0FnB5/abyssal_decor_1.20.1_0.11.0_Forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "additionallanterns-1.1.2-forge-mc1.20.2.jar",
+      "sha512": "bbd3a6ef1a30a6dc5858483a046b53372147d7290673c79c7efd5a7c6ef96d403e6cfdf1cd9a14416b09be5202858e89cce986346465c9a9700ab4bcfec25dd2",
+      "size": 3157057,
+      "url": "https://cdn.modrinth.com/data/jXNvTKds/versions/Iaib6CD5/additionallanterns-1.1.2-forge-mc1.20.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "alexscaves-2.0.2.jar",
+      "sha512": "d23092cf507f4cf66ead45d7b393393ea83a9002056962ee6c341e91323ae39e10f2aefbbbc9f5e54409eb3ee522ad0c2dd5661077b09f1e37d034cfdd4333a0",
+      "size": 74871657,
+      "url": "https://cdn.modrinth.com/data/U6GY0xp0/versions/lC8HHXOF/alexscaves-2.0.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "alexsmobs-1.22.9.jar",
+      "sha512": "b50280057926d750f9ffbf6a8df36deb37529356895f6bf59f25d272ecf69afccec65ec1a5c3a8bfad24f9475c15b93c5ec4666447b1fce26a90c41445bbfb04",
+      "size": 26350793,
+      "url": "https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "alshanex_familiars-1.20.1_v3.8_Fam_Mais_Raros (Gecko, Iron, Familiars Lib, Curios API).jar",
+      "sha512": "12d829e9f811e2e0982ff8040beb38addbf0beea414e0a1dab6ba3b41b2facae53127b42c7019ee64f3cd6e2e082b4b9268171be1b9b1fdb3186c3ec85559453",
+      "size": 23083875,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/alshanex_familiars-1.20.1_v3.8_Fam_Mais_Raros_Gecko_Iron_Familiars_Lib_Curios_API_.jar"
+    },
+    {
+      "file": "amendments-1.20-2.2.6.jar",
+      "sha512": "7d35e27c65d721011cf9d1b42e37630e4bb8eddf87da4d4344ecb1cc86596ae8f7fb8c942a327c7af0f2c4d1d8a6f77ea55a93d8731295cef837e55a8bdb8503",
+      "size": 1315525,
+      "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/nJORWvdh/amendments-1.20-2.2.6.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "another_furniture-forge-1.20.1-3.0.4.jar",
+      "sha512": "c57011a7e078cdb05ca05123d2ca3d01b1f3baca3555c067150e23d75268bb250b45a780da1488a49c08c46f6ed38e883f6cd47981babffe43b5f501984f1afc",
+      "size": 2463633,
+      "url": "https://cdn.modrinth.com/data/ulloLmqG/versions/S9tNKT5R/another_furniture-forge-1.20.1-3.0.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+      "sha512": "3176f928fb6c60d27f5edb610ca4ab0236175404eebf32797a1ec6cdd794bb294a260231579578536d03571377e43c6181adc75d8dd2c0733f17fce4f7e636b9",
+      "size": 47428,
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "aquamirae-6.API15.jar",
+      "sha512": "9a134941b020d33dcdbc8843eefcb3bfa9f5e68a7269b2f48f86f8c5dae1d0759c8431a94e77377ce001b72ef11014728bf83a2ac9fc590bf94496f4aef47ef7",
+      "size": 17317836,
+      "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/7lX4KLFc/aquamirae-6.API15.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "artifacts-forge-9.5.16.jar",
+      "sha512": "17890934dd62a8a3434208b534c6eca10df62d65a8f6c47a51eff9c7b821ebdd4d7b8519235072a357bbbedf78725d9ab438e6a388e29c899b1b8584cf6149ec",
+      "size": 850457,
+      "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/NEtfVCxm/artifacts-forge-9.5.16.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "athena-forge-1.20.1-3.1.2.jar",
+      "sha512": "5a71a1c220eafbfbdb570fa204454352b48d55f238db1a5b398a8c40f6b0fbd8c09a2f6c10def330abdf3daadaa24dfa52471f8de931a93fd99dc7d85b60960b",
+      "size": 91808,
+      "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/DULOQFj7/athena-forge-1.20.1-3.1.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "backpacked-forge-1.20.1-3.0.9 (Framework - Catalogue - Configured).jar",
+      "sha512": "5f557d09ebb4b48177bb9d7d77a8e0ab70105d0bca5bedcf7267d1916ccffb320e3dc32ad3cd3cdef9360dfc90f23739cd9150387f626932ddf127481d286b81",
+      "size": 1170981,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/backpacked-forge-1.20.1-3.0.9_Framework_-_Catalogue_-_Configured_.jar"
+    },
+    {
+      "file": "beautify-2.0.2.jar",
+      "sha512": "e1484165b14dd71473c6934647a71e62db3a281cbaaa66ef7eaf4f5325e9807820954156354fc92626c65f1dc17b7e9be4649c1ef6191b83b27bf749af0f302f",
+      "size": 838292,
+      "url": "https://cdn.modrinth.com/data/9BPuv4vL/versions/v9NnLuyB/beautify-2.0.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "blahaj-forge-1.20.1-0.1.8.jar",
+      "sha512": "4bef91ddaca3b8c2d946aa9a8dd278668874d4edce4eaa75c04b071e94e8e8d92d8ff2756f951f55e608376baa11d6bbbeeb31c4391924050e11c88365141757",
+      "size": 96287,
+      "url": "https://cdn.modrinth.com/data/V7VAUAtv/versions/HeUL0EZ2/blahaj-forge-1.20.1-0.1.8.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "blue_skies-1.20.1-1.3.31.jar",
+      "sha512": "9b3adb424cff067b5299cd4bfbb377d1cac6d7695d139e561eaf20901b67cc2e5f5fce242d68d8286f2d123b649b25a7f6d406a93d9bc65447772ddc6fe4016d",
+      "size": 83564111,
+      "url": "https://cdn.modrinth.com/data/DOSy3C4M/versions/YGq4rvX4/blue_skies-1.20.1-1.3.31.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "braziliandelight-forge-2.0.3+1.20.1.jar",
+      "sha512": "45d2ec5ba6256c3f5d819ed211149d469a98f86aa384dbdfd4b6de459b4403dfe14e9a53273f959a402733a760536728120ca4b7999ed08afecf53676a95174b",
+      "size": 2813612,
+      "url": "https://cdn.modrinth.com/data/Bgz35D5U/versions/Pd8yrF2Q/braziliandelight-forge-2.0.3%2B1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "butchery-5.3.1-forge-1.20.1.jar",
+      "sha512": "24ebaccf095c3675a723b002c0cb34f87c4cd61366cc8c5399c8bfe1a469cd4db69d89594e9667d92fe1ca5925a490922c9d0ac824765efc63e76bed461d81c8",
+      "size": 18734666,
+      "url": "https://cdn.modrinth.com/data/6YfOmC9t/versions/eSRqVGis/butchery-5.3.1-forge-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "caelus-forge-3.2.0+1.20.1.jar",
+      "sha512": "c2cd101a569fc124a3c25b692cce5825ebfce908985532dba6cb694407da09404654c7c9877ac0295327eb3351fca1d3a6088ca23ef98f76d3eabf7ad4d7d5ff",
+      "size": 40125,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/caelus-forge-3.2.0_1.20.1.jar"
+    },
+    {
+      "file": "camera-forge-1.20.1-1.0.20.jar",
+      "sha512": "1b7b7f2a56d1bf917577c55e38c68ef79ddd60ecf822f5ae0d36922a7c697f315b7e1abeab2f1a2e567e9c47f6ac4874922bb8ecf864b37c24b5d7f92f097fa8",
+      "size": 299726,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/camera-forge-1.20.1-1.0.20.jar"
+    },
+    {
+      "file": "carryon-forge-1.20.1-2.1.2.7.jar",
+      "sha512": "4f75afb703dd71c322d4e2e27d28d7ab4afeb0c242bcee6d1eb5fef59ee4347352f1ca55f1826743957d2e95a951ed13884356485b0a979b14010915079e2c29",
+      "size": 439457,
+      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
+      "sha512": "90815cafc03fa427f4dde53fbcd45ae1275d75367e101a5107b7566e3f91cf45da65b408b43afd39ddd708267a52c6d0f3e3d8aa8e9c479b1dbabc5353f1df08",
+      "size": 1236422,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/cataclysm_spellbooks-1.2.9-1.20.1-all.jar"
+    },
+    {
+      "file": "chipped-forge-1.20.1-3.0.7.jar",
+      "sha512": "be1871655e213cf488d5049058200e03655f63b5922b6031af142d79d8958dca6653e7fa501f1aa2fda5544ad44a4f593521a7927a516e99579406a23a187045",
+      "size": 15060263,
+      "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/pi3f4er3/chipped-forge-1.20.1-3.0.7.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "citadel-2.6.2-1.20.1.jar",
+      "sha512": "67f0d800157a807447ebf92e822bef8e3e441e471eba03592cd0c06541ae44130fef6c842764a4fb732b97dc4a5ff92210c39dd242b87106712d20ac976c5ba7",
+      "size": 3185379,
+      "url": "https://cdn.modrinth.com/data/jJfV67b1/versions/oD1qDb1C/citadel-2.6.2-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "clockwork-forge-1.20.1-1.0.2.jar",
+      "sha512": "9e1636d35bbf755f031bba8850b7cf7f7ef3b0e237b5a1f50cd8eb9d3ef9608ce2f2d5d98fff0221a252e935bf3cb0e1509035e993b0ab0e462339822a65186c",
+      "size": 1324959,
+      "url": "https://cdn.modrinth.com/data/h3OPQqBm/versions/KueyB6TB/clockwork-forge-1.20.1-1.0.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "cloth-config-11.1.136-forge.jar",
+      "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef",
+      "size": 1181413,
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "cluttered-[Forge]-3.0.3-1.20.1.jar",
+      "sha512": "c150e4bd8564ed06655bb3d7b49157c925626f6ac05774b24e50b70dd748914947c6e33428415659272aebb05f8e30f329d0ae22b4f53d8209893cdbe6ba6163",
+      "size": 5551679,
+      "url": "https://cdn.modrinth.com/data/UnAEo77V/versions/ROs8Cnzz/cluttered-%5BForge%5D-3.0.3-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "comforts-forge-6.4.0+1.20.1.jar",
+      "sha512": "5f8bc01de36814bbea454ad306efd6b7ae9de933117fe8c1197a13454804e4b71ddd0685a24ace45b81527a8489d4081f7e75b6c5d3f7d7c8f791520407fac09",
+      "size": 382083,
+      "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/gBDsc134/comforts-forge-6.4.0%2B1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "common-networking-forge-1.0.5-1.20.1.jar",
+      "sha512": "1d05a8a57ab47d53b10788d83a1a5621a22e29b6704e5e3365d6e5728513e2dc7dea976769edba2dabd259e01dbf4d3012cdb43884b1a3ca451543b6f3aa4a50",
+      "size": 20701,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/common-networking-forge-1.0.5-1.20.1.jar"
+    },
+    {
+      "file": "configured-forge-1.20.1-2.2.3.jar",
+      "sha512": "f59fe314f321b0a30ff4cdbbcb2bd129ce0d168429b4cd4d05d3416b5e0836d9819219fcc929aae652675d0b62c3a356689e31cc4f39a0a76efcc5103e2039d1",
+      "size": 418929,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/configured-forge-1.20.1-2.2.3.jar"
+    },
+    {
+      "file": "connectedglass-1.1.14-forge-mc1.20.1.jar",
+      "sha512": "9dee35f38a90c983c1b8812bf2a4eb13e58331697af36b5ddb3467d3115b5d2be601f5b323c88cfddc51014aaa524b2b1d93d674ffd3db55a16e369cb3232e82",
+      "size": 873714,
+      "url": "https://cdn.modrinth.com/data/DghO0R02/versions/5rewtxLD/connectedglass-1.1.14-forge-mc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "connectivity-1.20.1-7.1.jar",
+      "sha512": "c503757870d46f50dc92601165b7bc8c868850a29865462a8a59271e6334c0dc7aebca39e86bfd962bb37b432238a9e1d3f2e7831327d5da6624da7062da6e15",
+      "size": 112550,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/connectivity-1.20.1-7.1.jar"
+    },
+    {
+      "file": "constructionwand-1.20.1-2.11.jar",
+      "sha512": "a029f801dbcfacd230650fd018f7424535454fb2062d796cbe9cd622a9fe4ae80cb0d7883faa2775c27ed73a21dffbadb44ddc32ce1293ec098654393e7b1c95",
+      "size": 210312,
+      "url": "https://cdn.modrinth.com/data/bV2crgLh/versions/XCgKj8gL/constructionwand-1.20.1-2.11.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "copycats-3.0.10+mc.1.20.1-forge.jar",
+      "sha512": "b92d506eb21b46e1ad00b53e329e7870b4b5c0b3cbff9a75b560de71c0d950912500384b2ea396f6b0a3a69388a7cd1beaff711cf7501c4cc5512673339d46ff",
+      "size": 2003713,
+      "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/LlMxIysb/copycats-3.0.10%2Bmc.1.20.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "corpse-forge-1.20.1-1.0.21.jar",
+      "sha512": "2dbdcd7165c63d8debbe271c197d428528e9e45e3f20053dd9e945bbf63d8d99a422c6e17f0700845ce6e19488bfa69f330d8da549e786fd1c181f38e4036dac",
+      "size": 245618,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/corpse-forge-1.20.1-1.0.21.jar"
+    },
+    {
+      "file": "cosmeticarmorreworked-1.20.1-v1a.jar",
+      "sha512": "85bd5946cbbed8fa4cf2d98b3001ea578a2c312a5844553b01c78365de50f31961cb1f21be187fccec36bdb4947cea3b0b131836df0ee0cbdb0a5ac30d4155f6",
+      "size": 88752,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/cosmeticarmorreworked-1.20.1-v1a.jar"
+    },
+    {
+      "file": "crashutilities-8.1.4 (NA).jar",
+      "sha512": "64228adb77ac2c38bc65f47de5086200e42c5a8e918289e66e65108ddf97070664022830c1eafaddacbf715804f3abc8eda775c93784cfa848d1a4298a45035e",
+      "size": 233000,
+      "url": "https://cdn.modrinth.com/data/nbg22QFg/versions/2IKVjueV/crashutilities-8.1.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "create-1.20.1-6.0.8.jar",
+      "sha512": "5b51f5d31437d9bfbf221b67459abd87260d284874e1e23b7ed1d522b23a48059a3b1d2c1c541428da35dc6be15561b4f3c7f36aac6df3a0e8db6a278f6b0316",
+      "size": 19170905,
+      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "create-stuff-additions1.20.1_v2.1.0.jar",
+      "sha512": "165020b72403b58d1265685d5a13c3a32186c28ea95f3ebea3f677ff0cf3c271dbcbc701cfd2680fa846a2eb594f7d3c09c39f51cdd257b64c4e48fb108246aa",
+      "size": 1347694,
+      "url": "https://cdn.modrinth.com/data/aq9qUUQG/versions/Z3P99xA8/create-stuff-additions1.20.1_v2.1.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "create_connected-1.2.0-mc1.20.1-all.jar",
+      "sha512": "1f66d3e5303554ae2fbbbb19132699f1a5f552b9ead25f6a9ca0d63c1666bd57a1d1649329e6bec874e1c22da433355f12ee7a3948514a0b5e5e01c7e067f43f",
+      "size": 6692795,
+      "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/ODCH98Xs/create_connected-1.2.0-mc1.20.1-all.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "create_recycle_1.0.2_forge_1.20.1.jar",
+      "sha512": "782e0f16459df7d73706d7730393536ff95661e7fc1438f0ea7d0a660b37e06f978b3b0b11f7378cd440a32ebd881306dba8a2d37f1562f8227a242aefc9f94f",
+      "size": 89302,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/create_recycle_1.0.2_forge_1.20.1.jar"
+    },
+    {
+      "file": "createaddition-1.20.1-1.3.1.jar",
+      "sha512": "d9fd62d5041670e3194848624672674b2ef23a88348f30968574803786da0a56b3d34a1ab7e542d6666cd3983d88fbedce08b2c56165a464fee7e3c383c07ad5",
+      "size": 1547196,
+      "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/SecVSw22/createaddition-1.20.1-1.3.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "createbetterfps-1.20.1-1.1.3.jar",
+      "sha512": "2e678a188f8bfa5361fc277bd56cc443691eed9890db8a20dc9c16432ac6c183f73b509d648e238a54a7e901d542fc77fd327d94b8c66b677449d4a1b09e8484",
+      "size": 25211,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/createbetterfps-1.20.1-1.1.3.jar"
+    },
+    {
+      "file": "createdeco-2.0.3-1.20.1-forge.jar",
+      "sha512": "50b7e9bb7b09d720160b2491528f2ab751ad2299541be75cc6941e6b6c3d2d40faff5c5fa07a1bea9e3f43b73146ef6e0fdf6a106e65246b9767dd81053766bf",
+      "size": 3509013,
+      "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/e9gaSRMd/createdeco-2.0.3-1.20.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "crescentlib-1.0.0.jar",
+      "sha512": "f6f77e4b7d99fea3f5a268a5bb3152b42b4c4c2eda3ace682152c42c0c88f62dc3bdbf23cf06472eb845e1d3fef9839f803956c108e4a79efa268abf02bd252b",
+      "size": 5403,
+      "url": "https://cdn.modrinth.com/data/vCPw3wHY/versions/BI1gANPq/crescentlib_port-1.0.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "croptopiadelight-1.3.2.jar",
+      "sha512": "2417654e0242b8134fae6a8f83a47509e13ae01131d2a8e56f29c0fd512071ef5a17285fb919cc236a189dcead024c1e71bac09e5ef7e1a20e493cac1a1c842c",
+      "size": 86280,
+      "url": "https://cdn.modrinth.com/data/z2Ihxkgp/versions/zLhnr9EI/croptopiadelight-1.3.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "culturaldelights-0.16.7.jar",
+      "sha512": "57f4a9575bd4571a9eed9a45a5376253d42513abd0fd7aa448b2d781b6d36561065c3bce842ceef917c0369090ee3bf4c7ccccc625166b5e97f653312ae26c3e",
+      "size": 267386,
+      "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/mO8IB07o/culturaldelights-0.16.7.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "curios-forge-5.14.1+1.20.1.jar",
+      "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87",
+      "size": 398066,
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "dacxirons-1.5.3emergencyfix (Irons Spells + Dungeons and Combat).jar",
+      "sha512": "5fc3231e5779af3a7de121f27125394410bdaedc24abbc38357e1fe95978815405d18809171362ea31965a753860c8dc7a1bd1fec44eec85311d96662c8400c5",
+      "size": 415339,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/dacxirons-1.5.3emergencyfix_Irons_Spells_Dungeons_and_Combat_.jar"
+    },
+    {
+      "file": "diet-forge-2.1.1+1.20.1.jar",
+      "sha512": "e8ecbd64c8b35f7758ddac572c5127003702bf7fa365c19f9a2eb92c476823c5ab8598836b87f7a50823bafdc23a9235a5285160ed0ba4be875f698263b8fcb9",
+      "size": 368483,
+      "url": "https://cdn.modrinth.com/data/SsIkH9rZ/versions/oHxMouff/diet-forge-2.1.1%2B1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "displaydelight-1.7.0.jar",
+      "sha512": "649dda917f6c940b0b84d12c7e804e2e1b5880d9dff9ec8967b7f92630563f4689d1753635876c6e30dbe291549d585689f5a5a49701fc3a9984c80058da50cf",
+      "size": 1163304,
+      "url": "https://cdn.modrinth.com/data/yXepZhp8/versions/fbMqu6gy/displaydelight-1.7.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "dragonsurvival-1.20.1-01.01.2026-all.jar",
+      "sha512": "8eb5556967f2d41ad29c413c52bf3e9d106f0129109797fc5920f39ea43debc2b6a2631b4892f3c37a13808afdb653ccf98b8b34ffe99f939c097b099752104b",
+      "size": 8407717,
+      "url": "https://cdn.modrinth.com/data/9v90aG1X/versions/ECe4Gjbw/DragonSurvival-1.20.1-01.01.2026.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "drippyloadingscreen_forge_3.0.12_MC_1.20.1.jar",
+      "sha512": "b253926f9faab8ae069bb6cf4a5380ff3cc04071d44216ebc8cd032f68a4ae760320a03059fe5fa2daf6563f6fa39e90fc659b6e64bae94079ae8e74ae8342d5",
+      "size": 239365,
+      "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/SCbkqLQR/drippyloadingscreen_forge_3.0.12_MC_1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "dummmmmmy-1.20-2.0.12-forge.jar",
+      "sha512": "3ad3237a847cdbfc93df1eb0eaa75552e9a1aca871e04106948317ee930b04e6e1d84fb776f3d21bd17ceb5bf033833562bf7294c7579a4e6f5abbf86f1aa32f",
+      "size": 839685,
+      "url": "https://cdn.modrinth.com/data/Adega8YN/versions/c1HMqDvI/dummmmmmy-1.20-2.0.12-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "dungeons_and_combat-1.2.4-forge-1.20.1.jar",
+      "sha512": "04c5bb6ba9abb0d9868bbea74bbe716fb065596241b839066f5c05b251fdcf2db0e71ee61f63405e9d87d05b5ccfad857519d2611c9503936982cbab3309d976",
+      "size": 12598772,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/dungeons_and_combat-1.2.4-forge-1.20.1.jar"
+    },
+    {
+      "file": "elevatorid-1.20.1-1.9.1-forge.jar",
+      "sha512": "66e4381574f8b53360ccbc30f3c794ec48085f885ae9ab18970c7e75b7330286535f8ba446bf51c87f7ec271f8256433f492356e2d6f9ca978e1acdbc0806374",
+      "size": 187868,
+      "url": "https://cdn.modrinth.com/data/hi2dSXTu/versions/nWSTr4AA/elevatorid-1.20.1-1.9.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "sha512": "46ac9c5260232edd24f16d1724fe1acd0690f448927ba888add9d3a7a3a24fc6bec91ff171686ef7feb49f8ded40f9c7a53b25559ea8e9c60133dfdafde89e89",
+      "size": 680255,
+      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/2f5mEUPY/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "enchanted-forge-1.20.1-3.1.14.jar",
+      "sha512": "17cf660d8439c85d5a1070d675b2f25ed8659bf46e34560d09ddf50ce6ff7da428483f76e19da2669db21dfbffa1ef3b0ede728c98cfde8956f88e81992c90bc",
+      "size": 3173365,
+      "url": "https://cdn.modrinth.com/data/HsbpdVo9/versions/kPTWFJtg/enchanted-forge-1.20.1-3.1.14.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "entityculling-forge-1.8.2-mc1.20.1.jar",
+      "sha512": "45c54f5f69cc75d0c9c79a716c182d3d9ee59d9883d2333030f191176ee70922ad281ea1b60d2f10bbaf8be96a3454c6d14ef484d1db49c153c97859dbc4ffb5",
+      "size": 478568,
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/zinofwiX/entityculling-forge-1.8.2-mc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "exposure-forge-1.20.1-1.9.21.jar",
+      "sha512": "66cac5264409cf35edc67c1f06bb0876bae664801fa1bfbcc52a17bbe4541a8f8dba27874ef2f7043b7a456e628c20a7b1c1effa54da1ce238b5530c785c0c7f",
+      "size": 2249297,
+      "url": "https://cdn.modrinth.com/data/hB899VmG/versions/ob6nJLBU/exposure-forge-1.20.1-1.9.21.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "exposure_catalog-forge-1.20.1-1.1.1.jar",
+      "sha512": "e93ad2600625ac5b7321723ba979d799c1a1bc82ff51d80b109dced2e8d9d23114e7d578c03cba1c65aee87d87199b962bfad32f4df0e01039fd57eca0268e0c",
+      "size": 330210,
+      "url": "https://cdn.modrinth.com/data/PWcQ3kcp/versions/2mITQhT0/exposure_catalog-forge-1.20.1-1.1.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "exposure_polaroid-forge-1.20.1-1.1.4.jar",
+      "sha512": "197b46b55ea5ab541be50eff7eeb0414328ebef36bd5e166078ee67786772c0560f3177eaa68254dd70068952c633ad1de38f2758154fb1a89cf31019f157b2c",
+      "size": 347523,
+      "url": "https://cdn.modrinth.com/data/WEWiqYkW/versions/EPtwx6EP/exposure_polaroid-forge-1.20.1-1.1.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "fakename-1.20.1-1.3.1.jar",
+      "sha512": "92e0d829f7fdf58c60c0a9525fa1df72e351d9906fe75a0e4eae3e7ecdc779580bffa834ece4972f4f96be63f5775096732e7ec3e376ee6ce6c8fef4514b1a81",
+      "size": 57569,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/fakename-1.20.1-1.3.1.jar"
+    },
+    {
+      "file": "fancymenu_forge_3.6.1_MC_1.20.1.jar",
+      "sha512": "8026a95377f6c161beff5781debc285734c615b7d53588ba73191b6c2fcff459743719cdfe229e815e7831abcdb9ba564238486412fc1c95f412c9c06c40b96a",
+      "size": 3573344,
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbpUneDg/fancymenu_forge_3.6.1_MC_1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "fantasyfurniture-1.20.1-9.0.0.jar",
+      "sha512": "8768e1ed7c06a09fd4df3f16a8be7680f19c632240ccc3662df9e42572035a3e5957327e77f88c987f2fb6a284f1e2c8b8b6ad1f23e46be36e0adda60bbe2791",
+      "size": 3202951,
+      "url": "https://cdn.modrinth.com/data/A0nfCqYw/versions/o3iXCBa8/fantasyfurniture-1.20.1-9.0.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "farmers_croptopia-1.20.1-3.2.1.jar",
+      "sha512": "c60e5d7f46ad0c0ac2f54f8a166e09dc80449e5449fa5881f748c4b0c1d1663ffe53650cbec13592c7b36db5a32fcf34acf0e805e6726c1206363e56553c223e",
+      "size": 298768,
+      "url": "https://cdn.modrinth.com/data/nyIn6Lmk/versions/Xo88YLqa/farmers_croptopia-1.20.1-3.2.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "fastpaintings-1.20-1.2.7.jar",
+      "sha512": "917595dfe0834d765751ee7272ef212df3d5077a651483b285d4e252819f56db5628e174c22a419b9038c25aa36f85bf22964e862920d2835f77bbd9baa87168",
+      "size": 309400,
+      "url": "https://cdn.modrinth.com/data/z3TzcquW/versions/Bvjyyy1T/fastpaintings-1.20-1.2.7.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "fetzisasiandeco-forge-1.8.0-1.20.1.jar",
+      "sha512": "d3cddc9134a733d2c0fda6e100d7a808d19ed566a60775068c709050d67627988a76917225714d5b78ece0bf26ca6a4c2049db231161eb39d428cfadb25eff84",
+      "size": 20030286,
+      "url": "https://cdn.modrinth.com/data/Eg3hDPUB/versions/rRsXTpa4/fetzisasiandeco-forge-1.8.0-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "flerovium-forge-1.20.1-1.2.19-all.jar",
+      "sha512": "a137aed55fc3a845df7a7b8dfa3c59107bcb1aa0490f2d5f442b2b21a40fdf0fdddd43da2a3d80417e7eb8dc701e6e1cded341889a69dc5ca45356c7417101b7",
+      "size": 254081,
+      "url": "https://cdn.modrinth.com/data/4Rh1Mobu/versions/nBTmGp0v/flerovium-forge-1.20.1-1.2.19-all.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "forge-delicate_dyes-1.20.1-1.1.0.jar",
+      "sha512": "4c20df00e3181a777376ce1d01210f0b59ae2a2f6f63bac3132b71bec284678eab7fb93f7725a9c7748bb57a89c31418cab6692daca9cfdc4e0263ed9f21e0b0",
+      "size": 1277644,
+      "url": "https://cdn.modrinth.com/data/vGh3hhYH/versions/lzwYboMH/forge-delicate_dyes-1.20.1-1.1.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "freecam-forge-1.2.1+1.20.jar",
+      "sha512": "14d5194c02d6281094efdc857e608b412cdb84ffbf94a06401c8509daa74914273e18224f05d9fe9bcea23fa70d5350c6edaf8bf657e58787f08a4553169c0d2",
+      "size": 75389,
+      "url": "https://cdn.modrinth.com/data/XeEZ3fK2/versions/bvoDmWip/freecam-forge-1.2.1%2B1.20.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "fusion-1.2.12-forge-mc1.20.1.jar",
+      "sha512": "90122c1dbfefb807f2a5beea56fc9d9beed2dec36abe04b28d91a7bcd9cab66e26acbe7281c31f418c56033fd88091f968bad6ae3ab0f582af04d29679555343",
+      "size": 544586,
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/EJMDd0qw/fusion-1.2.12-forge-mc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "fzzy_config-0.7.7+1.20.1+forge.jar",
+      "sha512": "d082b2fcdd2411312f0ce096c35e6167c453f85c979c4273cc92cf246cd0855d825865d79d47933a1bf3f1caaaf17b5a9415d4cb58ace26582434843380e3c1d",
+      "size": 2397175,
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "gbf-1.0.1.jar",
+      "sha512": "6177b621b85e3b662e8b45f97bbe671aee4d8a91a5d7829b1d857938b27fa3ae2067d31cb1c154860075c8aa1277c045c76e4f400d793df0a77d6cf50d4de6a8",
+      "size": 16338,
+      "url": "https://cdn.modrinth.com/data/CZyWdBUo/versions/jDFobCZf/gbf-1.0.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "geckolib-forge-1.20.1-4.8.4.jar",
+      "sha512": "e3ddb9b3688c5dc7e32befe5b7849447acf08e7f839c453e2e7034dd01e194118a6a496205aa89dba797709fec0c06b8ea4680536ef6b33fb0c29a976c09d576",
+      "size": 1038209,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/geckolib-forge-1.20.1-4.8.4.jar"
+    },
+    {
+      "file": "genshinstrument-1.20-1.20.1-4.0.2.jar",
+      "sha512": "402e106fa20d0b3acb2e8b8f1f8d812d67392810af71d6f4c5d62bee8f47f72f4e02ebf26cb4fd81d0e5f31adfd3303620540f1d34795e82d9891ec0ea417c1b",
+      "size": 6379391,
+      "url": "https://cdn.modrinth.com/data/UUD6Qkij/versions/WOdaNcqX/genshinstrument-1.20-1.20.1-4.0.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "gnetum-2.5.1+1.20.1-forge.jar",
+      "sha512": "b737f8a5a503e2374184afc0a132dadbbbf66596827737ac439cd1a3880d65e83addf61ef63b93352c93ada3eceb23473743b693179e6d7808c0133177915c70",
+      "size": 734397,
+      "url": "https://cdn.modrinth.com/data/7MoE34WK/versions/ZmXeGdhH/gnetum-2.5.1%2B1.20.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "gpumemleakfix-1.20.1-1.8.jar",
+      "sha512": "6e513fa050f21d7f43f1c8a698d3702e08836ef1dfcdc5fdd20ad9dc51f25d3934b11149095240899adb88eec2602cb858ce23dc32f770b118e9438fd68561cb",
+      "size": 7997,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/gpumemleakfix-1.20.1-1.8.jar"
+    },
+    {
+      "file": "gtbcs_geomancy_plus-1.1.0-1.20.1 (GTBC Lib - Iron - Mowzie).jar",
+      "sha512": "52e5ce4f3e47b62c2287cdc68b627f89601e450532f38bb6fcaf4413e95f475218252daecee75b66c3e1cfb6fa7316b31f7f7e1e00d4e8c6cc1f9d1e78b31bb2",
+      "size": 492065,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/gtbcs_geomancy_plus-1.1.0-1.20.1_GTBC_Lib_-_Iron_-_Mowzie_.jar"
+    },
+    {
+      "file": "handcrafted-forge-1.20.1-3.0.6.jar",
+      "sha512": "d3c2eb6fad0c274d4ce9e121749252bcbc19a1b0ff5b619255a08f22e3aade51d3f3fd454712de5b1cb8242e78c2f320ab99d2c94f96f372b4089dbc66a8d78e",
+      "size": 7111059,
+      "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/N7wZwOFy/handcrafted-forge-1.20.1-3.0.6.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "handtohand-1.0.2-1.20.jar",
+      "sha512": "67f0ca8de44fb38cc374a0e4eb77f4b3c14e2dc1b37edd440aefd80e42a413d61c75ceda64d813879f30df337287cf8f6a9538684207e3bfe5c5e802ca6b8423",
+      "size": 23095,
+      "url": "https://cdn.modrinth.com/data/ppwwHBqG/versions/MCFWR4CI/handtohand-1.0.2-1.20.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "hexerei-0.4.2.3.jar",
+      "sha512": "44c6a9263f175c2cb0e6ee2b4372cdb53f7904bd7585a634b81bae221e8a7284aa30b733813f48de3550c97009219898663e28d06b2210fb1ad9596e9f484141",
+      "size": 11374032,
+      "url": "https://cdn.modrinth.com/data/IQSOHVhI/versions/z5SfvrzM/hexerei-0.4.2.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ias_spellbooks-1.1.0-1.20.1.jar",
+      "sha512": "a530e5272e4d6cb4e2e3ba33ac066d179f798c28288a45ca572f2004bdfe1d3617785eda621882b2dbb353d87d0145061a8830e56ee8f9b78ab8f275eb3ea105",
+      "size": 508352,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/ias_spellbooks-1.1.0-1.20.1.jar"
+    },
+    {
+      "file": "immersive_melodies-0.6.0+1.20.1-forge.jar",
+      "sha512": "4bcaad08a6a9e0aa6f62dae336ac207ea5c80cbf31cf9aa486d8453aa5bfa6791c3e30d1a6f7c846f144863dbe2c948b61265562aceeaa736e9bafaecfc54a85",
+      "size": 5517578,
+      "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/kOWwG85P/immersive_melodies-0.6.0%2B1.20.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "irons_spellbooks-1.20.1-3.15.6 (Curios + Gecko + Irons Lib + Player Animator).jar",
+      "sha512": "d1e43f04824912a37321a1ed5acb14fb5b1088498735f169cd23d570660862800a37addceba80cdf85cd1fc3163458f9fe19ca3613bc23a2fd1659a04899db4f",
+      "size": 15099270,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/irons_spellbooks-1.20.1-3.15.6_Curios_Gecko_Irons_Lib_Player_Animator_.jar"
+    },
+    {
+      "file": "irons_spells_delight-1.1.41.jar",
+      "sha512": "4cf71db9536b036fd7a8de4f603ec99606466f107d091209cc0620ee2fa5e11854ca0b598b9a950494932411df25cdf62562b30c1bfe4047b2dcd946fd298e44",
+      "size": 794233,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/irons_spells_delight-1.1.41.jar"
+    },
+    {
+      "file": "jei-1.20.1-forge-15.20.0.112.jar",
+      "sha512": "12e3d1ff7cc7db7bb8fef6fe1fbc5136ccd80b5094f47d6cd08119368aec72a967d372caa8d786a4f6782c8ee70a109628f0942bb62736352cf4121d21e1b36b",
+      "size": 1385600,
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/4r3Kp7U7/jei-1.20.1-forge-15.20.0.112.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "justzoom_forge_2.1.1_MC_1.20.1.jar",
+      "sha512": "f74d01e2085f3242029dfc4dc0b49599679e36334c1dc0fcb76e75f229f49705ef0538cc06004ee6e4e909c7ff027be818a4daf5cf9c7437537e6adc754d2879",
+      "size": 204574,
+      "url": "https://cdn.modrinth.com/data/iAiqcykM/versions/HrSzoCLd/justzoom_forge_2.1.1_MC_1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "kubejs-create-forge-2001.3.0-build.8.jar",
+      "sha512": "1c6fa2b3dc52683bdf124ebfc507ad5adb5f1ceb147181466be4e495bc6eab1411976911477df538369ff2529607cb73bf3b4a05a8ed2f24804f4891d7635981",
+      "size": 30960,
+      "url": "https://cdn.modrinth.com/data/T38eAZQC/versions/5vppyenb/kubejs-create-forge-2001.3.0-build.8.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "kubejs-forge-2001.6.5-build.26.jar",
+      "sha512": "71ef9e5eb5f3bead86b635b42ad305d075c6487e631217b281d938193dcdc5fe0ff6bae8c86dd4e069726223a66e8690c0610f736c5a62910f60fd80edd575c1",
+      "size": 1658792,
+      "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/hVR2xUSr/kubejs-forge-2001.6.5-build.26.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-bakery-forge-2.0.6.jar",
+      "sha512": "85922a4f0035a6d8eacfbbb109c0a7ffd79a8b227163588f39d42007fe33466f9a067ec88990bce8ff09e515d86839a8f3feb1566586028cd3e6c7ceec6ea7cf",
+      "size": 1222186,
+      "url": "https://cdn.modrinth.com/data/oNB5jhlA/versions/Bz6DYFDT/letsdo-bakery-forge-2.0.6.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-beachparty-forge-2.0.3.jar",
+      "sha512": "f414ec1cff60a3abfb08fb614df98afd9a9a3a3e61bce2d06cdd67a3a8f4540fcc231a52506faabe630a9b2197437650cfd764d3fa004597126d46518091ad7c",
+      "size": 7463557,
+      "url": "https://cdn.modrinth.com/data/GyKzAh3l/versions/b3xwehb1/letsdo-beachparty-forge-2.0.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-brewery-forge-1.1.9.jar",
+      "sha512": "a567acd7a5991ed6c6fa58a205cca81d230c21fd9d9ad553aa6d17f29e5a2d012d386cd541dd65b5585c025c14e5686a9a871761b85082131fadef6f8705c626",
+      "size": 2228646,
+      "url": "https://cdn.modrinth.com/data/cV5LQXKx/versions/vqYszE4F/letsdo-brewery-forge-1.1.9.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-candlelight-forge-1.2.13.jar",
+      "sha512": "cdf2d51edd2c38aaaa27261032ddfb3e20eccd5e4eb44e5f57fca956404ef7e07dbf04d349b265a104ea1156848b3fcf3a6b278e7361b362fc77eaba13ed69fd",
+      "size": 2618138,
+      "url": "https://cdn.modrinth.com/data/mPND0Adp/versions/ImuP9F4N/letsdo-candlelight-forge-1.2.13.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-farm_and_charm-forge-1.0.12.jar",
+      "sha512": "d1fafcd0c9bff4ee64092d2617258d4712c0862036be0024db0c68674b1acba3db3848f0ed5b23a7254080489084f0a8cc38522ddd881f24b4e502f0d48185cf",
+      "size": 2319050,
+      "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/UyTJY7PU/letsdo-farm_and_charm-forge-1.0.12.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-furniture-forge-1.0.4.jar",
+      "sha512": "8d0bbd954f9616b20b2a32cba9cde34d19f2a3465517e7c1227e9ff6dfd6fd6adb59377524c7776bd5c8e8074c26bd79ca48b4de0fceaf177727f5d9d9b2efda",
+      "size": 2816299,
+      "url": "https://cdn.modrinth.com/data/3JQDJrYW/versions/CGCP1SRw/letsdo-furniture-forge-1.0.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-herbalbrews-forge-1.0.12.jar",
+      "sha512": "68db55593718c1998f06eb023cef456106a7f8c357288af1036c303fc9a9bb0018b19bef159e004c0b60ed20eed9fbb3107f0f5b3035d682111b92c0f4cdd86c",
+      "size": 735868,
+      "url": "https://cdn.modrinth.com/data/Eh11TaTm/versions/qKfEj2BA/letsdo-herbalbrews-forge-1.0.12.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-meadow-forge-1.3.25.jar",
+      "sha512": "0d5a91be33599f51b04815fc795d5132612656812ee8a4fef9f5526754c1f3e7fd259dbbcbb15949e2e07664638fd6627d56bce2acaec0d0c4daae733ae6602a",
+      "size": 2676511,
+      "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/phZQOZzG/letsdo-meadow-forge-1.3.25.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-vinery-forge-1.4.39.jar",
+      "sha512": "6c3da6c55b435d50dd4a670881a50a8ec672258f5dd920da2b7dbafc5df085ce7b70d390cf8569be919ac8c6053e0ffcdd9b7846058077dff444da251b86a0b4",
+      "size": 3174482,
+      "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/YpD6ue8A/letsdo-vinery-forge-1.4.39.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "letsdo-wildernature-forge-1.0.5.jar",
+      "sha512": "04b909e101c4e27d58add8897eccf0f31e7c17995db85095b133f9b97ca9ea7b8743c8ecd546326af47c3e537256a13651f6942d2818fd7ae1f34de6cf23018d",
+      "size": 2097218,
+      "url": "https://cdn.modrinth.com/data/AAiRU4aQ/versions/qR7hZ2XI/letsdo-wildernature-forge-1.0.5.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "lightspeed-1.20.1-1.1.2hotfix.jar",
+      "sha512": "d795acc8f1614235c1062f94b58448cfc5893671123ef80b1ac372e871d34195a22abda1155bd400dd6ca2cfd6e7eab9d904f53cc97cea715c8f6c0d8aaee151",
+      "size": 40285,
+      "url": "https://cdn.modrinth.com/data/niZHUKxZ/versions/MUVGGG4m/lightspeed-1.20.1-1.1.2hotfix.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "lootjs-forge-1.20.1-2.13.0.jar",
+      "sha512": "c8652b1ccffccd66885dc9dc89490afe46f055c9d9ede2fef24e06978db5957815e6125974670263ab15c1d60d7106954f4d10aff48cd7f1e04277e351d1aa2c",
+      "size": 242227,
+      "url": "https://cdn.modrinth.com/data/fJFETWDN/versions/RjTRvo4g/lootjs-forge-1.20.1-2.13.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "lootr-forge-1.20-0.7.35.91.jar",
+      "sha512": "9b576ec6008a5c86ce9ea218285bc133f49e9eaf8f4b854fa49170a9cc3c8de028b236f2e563493405732277fd1d2909520d5961076b3ddbffcb0c7c539b4826",
+      "size": 458532,
+      "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/HmhkyU8X/lootr-forge-1.20-0.7.35.91.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "mcw-doors-1.1.5-mc1.20.1forge.jar",
+      "sha512": "dc9180f0cfb049907be62a3d6429b7c469b4d7a44c1c5a8b9617aa673843f880c354febf22a22d4a995ea2ec9e5a75bb4628dc499bfb4a199b2b9e6a9ba39e26",
+      "size": 1246753,
+      "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/n8BlIUm3/mcw-doors-1.1.5-mc1.20.1forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+      "sha512": "092afb73ed251fb4261c537bebe1a01bb3e6a96775f4a2244ec21927486955fe240e053ec23b6b575a994ef80e70a27130beb92f3de6ddf71b1d06ddeeba53ef",
+      "size": 708634,
+      "url": "https://cdn.modrinth.com/data/GmwLse2I/versions/HnyfcyJ9/mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "meds_and_herbs-1.20.1-2.0.3.jar",
+      "sha512": "5ff0dcae656dbf7819015a588f67cf830779a0d3554a0fd2e634551365b571af893c46370c936893e6dafacbc463508dd1bb4563165b7ff4395b5053fde7bc29",
+      "size": 3881655,
+      "url": "https://cdn.modrinth.com/data/d4p3w66w/versions/xsD3afN5/meds_and_herbs-1.20.1-2.0.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "sha512": "43c60d0cb98b1642d663e3cea68d50c01e9be82361851bf40c5c869e6593499aaf4b410d891d07a083f3c4b2df7fc06b2f8fbaa3c661a5061d46e250c017d30f",
+      "size": 37178,
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/lJlW5r8R/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "mezz_config-1.20.1-forge-0.6.10.jar",
+      "sha512": "7136f756983da5a067f94e4879a7b2a7cbfa66049561a213963280a5957a119372f8f614908a6a67aaff0966f5668bb31c2727479c71dc3ee67884912d19b1fc",
+      "size": 386107,
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/toOvLp8Y/mezz_config-1.20.1-forge-0.6.10.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "mh_automated-1.2.2.jar",
+      "sha512": "c90dd516954e161ad80b0bdff9af921ccfd6113f5932aa6fc14b77db629c45059b5414f12b47c4fd7ad0a19c685a29f0d8c4e470987a4dc4a18700c3c0ae2ea9",
+      "size": 1285207,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/mh_automated-1.2.2.jar"
+    },
+    {
+      "file": "modernfix-forge-5.25.1+mc1.20.1.jar",
+      "sha512": "16ed32ed2e9e153cd6adad6d5d32280f33ce79b5b9829576f26bab9c8f37e1c415a49c86d11839de9527ab1c5222e32946792b5819d9f6a76daffeea305a3848",
+      "size": 895267,
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/PbIMs8a8/modernfix-forge-5.25.1%2Bmc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "mowziesmobs-1.7.3.jar",
+      "sha512": "cd353cae6ea53b2c8026f570e52f38ca19982c4db60b62ebd1afd5d8d54febdd7d3805a92a8f6ab31522fb9fe709e50f63110854b701cd50ddd3cb11cb0f9e31",
+      "size": 35239406,
+      "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/WMCZ4t5U/mowziesmobs-1.7.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "msmpmod-6.3.13-1.20.1.jar",
+      "sha512": "ae49b40fc066c360ed99765edad1826a27ff6ec8fa977fe094fb08341d337ff0fec9c7c4adccae132d99b3679c6e1b312eb9bd0caeace6f5650376400eda7673",
+      "size": 14037759,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/msmpmod-6.3.13-1.20.1.jar"
+    },
+    {
+      "file": "musicmod-0.6-1.20.1.jar",
+      "sha512": "8eb272e3532f30f1eb8300de077ff0f4eaff388dc492bb7cc5c517ac680b0de06647e39bb1fbaea9455767ff85f01a8b82ff8f13a4550f91ff1d35fb8ef0f373",
+      "size": 334669409,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/musicmod-0.6-1.20.1.jar"
+    },
+    {
+      "file": "mysticalchemy-forge-0.3.0.jar",
+      "sha512": "9ba200da7d72f89e6e162bf2dd12fbdc24a330b3cc8e5520ec908fc71a675fe3dd01b40b17553f21ef7ac274407de437d298ce092f382497867b7af38ceade73",
+      "size": 85498,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/mysticalchemy-forge-0.3.0.jar"
+    },
+    {
+      "file": "nethersdelight-1.20.1-4.0.jar",
+      "sha512": "3146b9438caac5e148748beed7e7f1a5e446c40ca826e476e46fb623175b2bd58c1f4a74cab4a08dd1749add5d088440217ad68dd0b800d1ac8938582d2e81b9",
+      "size": 366047,
+      "url": "https://cdn.modrinth.com/data/Vv0RM7WN/versions/MTDQhZd2/nethersdelight-1.20.1-4.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "nightlights-1.20.1-1.1.jar",
+      "sha512": "803c5e7a2f07584d9c3308d380d8be4e135f0045e2c910d4fd5909e3e5ac33b79c3cad5ba609909346e52df4c678139bd0614f22293b29bd0ac10c23fcdf622a",
+      "size": 377881,
+      "url": "https://cdn.modrinth.com/data/s7pMb898/versions/7QFRIFZg/nightlights-1.20.1-1.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ntrials-2.0.0-HOTFIX.jar",
+      "sha512": "c8937bc6deb062f8921365c90812ebc451399b3c9013fd282e8fcecc5b7fc746bb1198ac49c1844ffaab9d07977cc33df108ae8124fb29a510e03e5adfb37f9e",
+      "size": 4350135,
+      "url": "https://cdn.modrinth.com/data/CPolhvYL/versions/qrhqB3S2/ntrials-2.0.0-HOTFIX.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "occultism-1.20.1-1.158.0.jar",
+      "sha512": "cd67823def83291dd4163a78d0bb97183fbe8e17a8f38077433b7978630160b96319e9769b4b9dbce7126da8dc412c7919e3e62f97df5f3f32e6982005560bc9",
+      "size": 3960907,
+      "url": "https://cdn.modrinth.com/data/sbJh4AZw/versions/hs5pHmiU/occultism-1.20.1-1.158.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "occultism_kubejs-1.20.1-1.0.0.jar",
+      "sha512": "65f566c8c48282284ec766e7580a02c2d01fe8b83b8fac4bafb5d9d9a00f0a6dd988460a0ffec9df3cec95585ba7a0751fb1f2cdc9601d13cbf5601e4a3a723d",
+      "size": 414299,
+      "url": "https://cdn.modrinth.com/data/u5J68aYW/versions/BhOa2fom/occultism_kubejs-1.20.1-1.0.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "oculus-mc1.20.1-1.8.0.jar",
+      "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
+      "size": 2851119,
+      "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "sha512": "916501acefab2a33f7b5438375dec0c3d523975d82c807c98496227c107c1efd57c95d9e1501d657513324a9ad617eb8ef7e963921263389af896da55dc707a9",
+      "size": 188661,
+      "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "palegardenbackport-forge-2.0.3+1.20.1.jar",
+      "sha512": "9d4b268feeb46e91250ebeb2d391172d92356444d9ef0751ce85bb0201ba6a355947ffe5129304ed4b215f925dc96a25867e89bcb3f5ac37ed7ffd453ef188e4",
+      "size": 2367640,
+      "url": "https://cdn.modrinth.com/data/wjFTvIvm/versions/DZbQXHx6/palegardenbackport-forge-2.0.3%2B1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "particle_core-0.3.3+1.20.1+forge.jar",
+      "sha512": "46694c2525b1e14b20ec6043ce9f7e7b92b9fe3a7d55c995951ec54d7acecf1c1a8a674d829efb42e6d1d9c7b0a29fd0edc834a876fb5a85ad90f35b932748ff",
+      "size": 773448,
+      "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/cFafZfyr/particle_core-0.3.3%2B1.20.1%2Bforge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "particlerain-4.0.0-beta.10+1.20.1-forge.jar",
+      "sha512": "65b2cf92224f3d4d4a33b2603fe4576410b5fa3bd6023711fcb8359922e15b883f5a1c1bba9756825690a752dc3a143b17f151494fe9d4bb9924dd04e3e744c8",
+      "size": 1239956,
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/t4FtGT1K/particlerain-4.0.0-beta.10%2B1.20.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "pipez-1.20.1-1.2.5.jar",
+      "sha512": "0381180b27519d1be5eff9c9f16bf0bebce2b745f967f0c1c13d8de2a9e710754a2f8fe56a48776398865a43142a66f680aa10039f5289210c059b6158f8d052",
+      "size": 423184,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/pipez-1.20.1-1.2.5.jar"
+    },
+    {
+      "file": "polly_pets-1.3-forge-1.20.1.jar",
+      "sha512": "f28b7a83474279de8aa527ce0189ec61d119667792b854092cfe1fef0616e279abbd7c731c7ef6fdb083d42b58c91a40495b5da00af5dfad0dbac866d9221edd",
+      "size": 2089203,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/polly_pets-1.3-forge-1.20.1.jar"
+    },
+    {
+      "file": "polymorph-forge-0.49.10+1.20.1.jar",
+      "sha512": "c36b4c3b893fa01619cf03750878913f37b59854282cd25ff61a8a81da59f0d8f0cb42da8da1e2ab20d0d86f8e0ad6e9bdf69925d1336a03fd23dbf9b232fe87",
+      "size": 299601,
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/UZBKtFyR/polymorph-forge-0.49.10%2B1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "primalmagick-4.0.11.jar",
+      "sha512": "89c81434f1642f369d8630a997e3f6563735cca34eab8a5f7629ddcc2469e358cfa95f21ad261029efa1e65ac1b5618b31698ccdf11320ccec6f8af6d9a8d6e7",
+      "size": 7584404,
+      "url": "https://cdn.modrinth.com/data/VlgDBPBy/versions/MHBGAvFU/primalmagick-4.0.11.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "projecterebalanced-forge-1.20.1-0.8.0.jar",
+      "sha512": "4aa8c2f01a917bf3e5560e3a03016c6648a2f881b547d1d9995cc0f807fe7d3d0ebbb51d4dd4ed1885e723222f0edb18d585d8473f8c4c17a7b39d9c450fc64f",
+      "size": 195517,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/projecterebalanced-forge-1.20.1-0.8.0.jar"
+    },
+    {
+      "file": "quick-pack-forge-1.5.1+1.20.1-all-srg.jar",
+      "sha512": "efe79238ef578f486ed90ae25b9d0a61fb294cafc40e0346f27df956ba2d1f1c5cfa6ac7bf7ed9c37cf9414d212762b79e9a80260abe1663c24b58813b8b0034",
+      "size": 652961,
+      "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/mrNJyUSX/quick-pack-forge-1.5.1%2B1.20.1-all-srg.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "sha512": "7b59c491d72801257c740626faab8c14ed580db28493c474147341531bca3de5ea822d4042d3786ae619449b6f6ffc1001a1cdc1b9276ec900e57ab17dd8989a",
+      "size": 713454,
+      "url": "https://cdn.modrinth.com/data/2gvRmQXx/versions/n947JjJH/radium-mc1.20.1-0.12.4%2Bgit.26c9d8e.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "ramization-1.0.0.jar",
+      "sha512": "ebf6d2ac237f8a0e16b7efd4b6ccb3f9be10f20d7d5a9408fd87ad7f73cea89aeb5ac05d1b742e49aedbdb4345e5037103ab44eeabe0145516c689039717ddf4",
+      "size": 25865,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/ramization-1.0.0.jar"
+    },
+    {
+      "file": "rechiseled-1.2.4-forge-mc1.20.1.jar",
+      "sha512": "d386c7c401fcb62b0a9822a38de99203348f8a2726d98076caf01f7abc08feaa33c86338717cfee070d890f2a95a625c85361a12203a96c7db0867957fc99a74",
+      "size": 11860511,
+      "url": "https://cdn.modrinth.com/data/B0g2vT6l/versions/ZZTYn1VH/rechiseled-1.2.4-forge-mc1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "rechiseled_chipped-2.0-1.20.1.jar",
+      "sha512": "250f3acb4c6c4fbc6e084544d71674586592081526476e836c2885c43f024dc3a7be1be167a35ba3e8f51e7b035e63a3215161121cfe0460fa705992bb40c0f3",
+      "size": 182898,
+      "url": "https://cdn.modrinth.com/data/ryYcxeeA/versions/Ewb8YzA6/rechiseled_chipped-2.0-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "redeco-1.14.1-forge-1.20.1.jar",
+      "sha512": "3c9124d0900a3dbc302e9f0b4fef849345a8278c095e47927b90a992f812645ce3e46c586691bb4706867689c374c36374b2d0588f2ae75df6bc287ed849af93",
+      "size": 3216552,
+      "url": "https://cdn.modrinth.com/data/xejiztgi/versions/bcwEUDw0/redeco-1.14.1-forge-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "redirected-forge-1.0.0-1.20.1.jar",
+      "sha512": "4f1362b1c0a4620b4fdb1282ae4fa036df843ffef4b0c1146d887a324f2517b4331691db42de09c7ca6729dad2993ff06ccd38b6f203e9623d25e17951b8fddf",
+      "size": 416660,
+      "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/cJBVuClJ/redirected-forge-1.0.0-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "refurbished_furniture-forge-1.20.1-1.0.20.jar",
+      "sha512": "40fd537c4d6a85140d1132af6f36bb3b857ee34e41d6688a6ba3809ab3a63a7e4aece9e59d7fc3603b0a3130deb9af0593bca3683f888dd64eb4fa3ba492c8ad",
+      "size": 6689588,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/refurbished_furniture-forge-1.20.1-1.0.20.jar"
+    },
+    {
+      "file": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "sha512": "2e05fe27529d00d7808a83dbe0c475a0fb96a20ebfd5c9767f4cc8dcd9a865e20a18de41fb9ed710e5cd2e0211c30303b43c1f22702af1d50ee7212ad83a54d3",
+      "size": 136923,
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/DERs8u7v/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "resourcefullib-forge-1.20.1-2.1.29.jar",
+      "sha512": "8dbe951d431545a7d18081a8b11a52a248e6d8ff9862ae6462b0f5a6f57ff523af12704c3adb071ae99a7c5c1dd895bd7875dea59f9c4956c1597a668b6e8820",
+      "size": 432753,
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "rhenium-1.1.0+forge.jar",
+      "sha512": "8220869a2d73e32d923d9872a829948912c0052f7032826be033b196c96f4bda40e9a0a6c20159447ab658d6f7f221fb7c5bc4c6bc8570b4d7f715b2a9bb000e",
+      "size": 52128,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/rhenium-1.1.0_forge.jar"
+    },
+    {
+      "file": "ruok-forge_1.20.1-1.7.2.jar",
+      "sha512": "0c5f7c307b42b7b11dd0342e1bd10741dcb8bdf35f3cb77ab77a10ffef73a43bb6f2be7a19ef167b7d01eafee54e81fb928bdce19df534a3fe82f35b94203f61",
+      "size": 330996,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/ruok-forge_1.20.1-1.7.2.jar"
+    },
+    {
+      "file": "rusticdelight-forge-1.20.1-1.6.1.jar",
+      "sha512": "d96d5d159006c474e7fffef2f28c4e78800e463968744cf5e3ae41ded2ad910c86be9b2e630b3d1c60c1b3759b25aecc94d390492a4b3937c4ef4f5764c702f3",
+      "size": 565773,
+      "url": "https://cdn.modrinth.com/data/foa4fGIH/versions/Q904t3Qn/rusticdelight-forge-1.20.1-1.6.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "saintsdragons-0.9.52+forge-1.20.1(Gecko).jar",
+      "sha512": "00c128c22aa095f932e277135091e6937ca10e649a22e469523d9d5e4e4a6d811e03856f41cd8661801e9043607470216ed2fbcc377ca8a1b6e1b5fd9f0fdc93",
+      "size": 24923975,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/saintsdragons-0.9.52_forge-1.20.1_Gecko_.jar"
+    },
+    {
+      "file": "samurai_dynasty-0.0.51-1.20.1-forge.jar",
+      "sha512": "848aa78e8494b7a93a550f1548699a87dd11599498e818709f8d8be8cc35459f81ba4b0825edd5bbd7f523475b109be9ad494823cddee932322282c1c5a3bb48",
+      "size": 2267792,
+      "url": "https://cdn.modrinth.com/data/lMWJDrbO/versions/KzZfg6EC/samurai_dynasty-0.0.51-1.20.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "scholar-1.20.1-1.2.5.1-forge.jar",
+      "sha512": "b40d338f99ba760fe180e2e35cc477b84c695503f5cb9b9e226db419e4c37383eeb833649ef7ad13711710cd10545273f40c8d9c6ff3e78814600608bc3dafa1",
+      "size": 849896,
+      "url": "https://cdn.modrinth.com/data/fX4dIQCo/versions/DxJo8Kc6/scholar-1.20.1-1.2.5.1-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "showyouridentity-forge-1.20.1-1.0.0.jar",
+      "sha512": "191824624e1c7e5096b1962d1bd8c52e71ec863377be52d2efde7af34ff5c38efb66a7e3496b1a7fcc4112f48e9f3a4bc5655c6e462544918cfa77baf06dafa6",
+      "size": 931512,
+      "url": "https://cdn.modrinth.com/data/IXLCwOQd/versions/PLa54EMw/showyouridentity-forge-1.20.1-1.0.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "simplehats-forge-1.20.1-0.3.2.jar",
+      "sha512": "5f2cf4278290a9b8893ed540eddc1e04059946aef633d611ec8d74201cf4c3b0917719f824b9463967c575c473e94a8dceef8ee6822639c094b25c50f6cac6dc",
+      "size": 1413531,
+      "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/PH3QFp5w/simplehats-forge-1.20.1-0.3.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "simplevoicedistance-1.6.1-forge1.20.1.jar",
+      "sha512": "e3c5963d456580195e0329be9fb7d1882b4fdcf91be2179ee14a557d3cfe97635f5dc1d5b568020b1985f5b80b47f441dbd81f88f326c777225db5235eb7f882",
+      "size": 61646,
+      "url": "https://cdn.modrinth.com/data/cabRLxLT/versions/Zsy8DhCD/simplevoicedistance-1.6.1-forge1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "simply_swords_overhaul-1.0.4-1.20.1.jar",
+      "sha512": "207826d38079f65b4e51d529d07d39a3c5c89bc4542ee4868ef1cd9ed4e88299d3d0940c96d2c9895b503f7a0478aaae3886b300c9c64aca834d1cc04ff3feff",
+      "size": 79665,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/simply_swords_overhaul-1.0.4-1.20.1.jar"
+    },
+    {
+      "file": "simplybows-forge-0.1.2.jar",
+      "sha512": "3991941e4c8448ea88e4b29082d06042d5fd0fb54e6a62a350eaec3b5e326f43092bd611732073ac03ffdbb7977bf50b762aff22e8020ddfab61224248ed53ea",
+      "size": 3880241,
+      "url": "https://cdn.modrinth.com/data/lkqOlxmM/versions/GfdHwhcj/simplybows-forge-0.1.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "simplymore-forge-1.1.3.jar",
+      "sha512": "71e9d7c7b1acef7aa3ef6750650acd1769e2f4aa3e008a634ee34103265d2bc0c3c5836f9ca5da33f994add3572d7d486b8dd91a1a146b3831c78ce85b2e7a3e",
+      "size": 1570304,
+      "url": "https://cdn.modrinth.com/data/zhpyD8Y0/versions/xevLkumX/simplymore-forge-1.1.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "sophisticatedstorage-1.20.1-1.5.24.2252.jar",
+      "sha512": "c997a4dc70aa26fc611a2cfd283e91e10920aa744480bf61f5ea50f80501360cf634af1d113523099f76575aae45c71e0632ce87b90bd62a3946576674725372",
+      "size": 2120792,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/sophisticatedstorage-1.20.1-1.5.24.2252.jar"
+    },
+    {
+      "file": "spell_reaction-1.0.5.jar",
+      "sha512": "e0a591a4efd7746e89a3629c3c6c4339653859d99be8e1a11c2c4861708868543fe0186e4fd873c27d4b2b15e27cb21eee801e92f2685372447f73028acaeb11",
+      "size": 108976,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/spell_reaction-1.0.5.jar"
+    },
+    {
+      "file": "spell_wheel_pages-1.20.1-1.0.0.jar",
+      "sha512": "233c3ab9c342bb998ae4511a46db8a7d4099b0b65e9979e02f75974e0ebb589446ee6cc4733e3f02cc03a8b17c1fa1927ae912ed64b4cd0ecc7cf4bbb4b28f44",
+      "size": 197316,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/spell_wheel_pages-1.20.1-1.0.0.jar"
+    },
+    {
+      "file": "spiceoflife_classic-forge-2.11.jar",
+      "sha512": "2bd5342a51c1a9a16663f50d763ff0c09e41d4edad633ed41bd6c3ed4f66d0687057acf35a2f7b1c5f8e62b927a1ab284d9b129cff02437972f2252c59e60ce2",
+      "size": 114928,
+      "url": "https://cdn.modrinth.com/data/Utos7Mlk/versions/wfxaszRZ/spiceoflife_classic-forge-2.11.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "starcatcher-2.3.19-FORGE-1.20.1.jar",
+      "sha512": "fbaadc4c91f10b42f341696d66f6caca5f2b5ffc77f1ff80c0baa1d6d71f5104fce2f636c2474e5648a40a7bfd14713416a2e7c1359cad305cf94b3eb951b4b9",
+      "size": 6959391,
+      "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/99MYui4e/starcatcher-2.3.19-FORGE-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "stateobserver-forge-1.20.1-1.4.3.jar",
+      "sha512": "41dbbbe2d00d3e0f9620fcf5bec5bc98b893f74f5912da7e56e4647156aee266ae8ca34825ce5cc6f133f739e01d8750fc4598dc480613657618f2673a8d74a6",
+      "size": 13385,
+      "url": "https://cdn.modrinth.com/data/D1lhcTKz/versions/BHMS4baI/stateobserver-forge-1.20.1-1.4.3.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "supplementaries-1.20-3.1.43-forge.jar",
+      "sha512": "70faa19266ffd70787f6484aa1ab5cbea69c9f39af36faebb6534eeb2123e333c5b39df06a151b52d78d701a037a36adc53eb5aa51a6710096e6ee216b45d59c",
+      "size": 13667742,
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/S0TIJ1hU/supplementaries-1.20-3.1.43-forge.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "tconstruct_js-1.0.5.jar",
+      "sha512": "c1486634282f180fc7a531438b8f6c5ee6b0c63645ed4d101b0c0fa3f6e9e754c869a2edcd9feae73f5031530eee6509b3b7fcd727db705bdc97c9e6fb88a5bf",
+      "size": 53271,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/tconstruct_js-1.0.5.jar"
+    },
+    {
+      "file": "textiles_and_trinkets-1.1.3-forge-1.20.1.jar",
+      "sha512": "e270a9741d7b469d3021dbb444fd777ee20611a35cbc05df16407b9a2adb6164c093babd25064641459bb8ae4d477bd2e227e018f210d0b3526725a2b6c0c200",
+      "size": 6099058,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/textiles_and_trinkets-1.1.3-forge-1.20.1.jar"
+    },
+    {
+      "file": "timecontrol-1.20.1-1.6.0.jar",
+      "sha512": "3579d0145938c3be22b6c969ba24a17dededa4aafb8cf47a60588df8b02aa858d9482539283f8bbbca9014905d543e25e3e7717c76dfa4818ed5882769bd1420",
+      "size": 137147,
+      "url": "https://cdn.modrinth.com/data/Mksh0eV4/versions/GZKokSlf/timecontrol-1.20.1-1.6.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "too_many_bows-forge-4.0.1.jar",
+      "sha512": "8accae3ec1d94107ddd47326db4530928926d88b9408f590bdfda449edbe3ebc2f43fc47585c144d5884142ca9bd8284dacfb3d2d05d4144bd2472d27a34674f",
+      "size": 999793,
+      "url": "https://cdn.modrinth.com/data/FOiJ92uI/versions/MUPpL0kD/too_many_bows-forge-4.0.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "torchmaster-20.1.9.jar",
+      "sha512": "9d813c615bd084d7115d542aab5394911e0c403c6ef0a986aa7cbe25a887d59c5f0145c91997b4a1c025c2c790889e0a1b19f9814fc3e7c4312c5433a7976e0f",
+      "size": 119348,
+      "url": "https://cdn.modrinth.com/data/Tl8ESrhX/versions/OTbqpyC8/torchmaster-20.1.9.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "trashslot-forge-1.20-15.1.2.jar",
+      "sha512": "0aa53be1d56e32c597e5dc81770d57dd31def9a545bff29aae4f075af9d5824a9262092b1756f304c855807e31b8b744ec88fc5797b735834eef1e4235074b7d",
+      "size": 117791,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/trashslot-forge-1.20-15.1.2.jar"
+    },
+    {
+      "file": "traveloptics-6.3.0-1.20.1 (NA).jar",
+      "sha512": "e265a2a412c1b6a835ebbcf5ca3405850c6375f60d559dd2e2ee4e4031f3d50a807614768389d75c067e9f55e0bcf527233e45f68af96967ef075b23ead7e7b6",
+      "size": 27382115,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/traveloptics-6.3.0-1.20.1_NA_.jar"
+    },
+    {
+      "file": "trotting_wagons-1.0.4.jar",
+      "sha512": "dec9a3b0e29850a51f7450909e98a1e77897fa54128e7eddd0ebdac793f5e9ad525aa26145addddeee5869184e3725372079599c31e2c2be7d5208caa5752b14",
+      "size": 1399413,
+      "url": "https://cdn.modrinth.com/data/X8CywXiK/versions/nLF9Zc6I/trotting_wagons-1.0.4.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "txnilib-forge-1.0.24-1.20.1.jar",
+      "sha512": "06881ae202d9903909c34a1742f38308f7a04e4ed9c5eb3bd09441920d2666c6f4ee54b38ed3688b612ade5a06d2a35b45fad8a232c4e8f7f6bf527f082f6bc9",
+      "size": 3743339,
+      "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/kQ8qnDHA/txnilib-forge-1.0.24-1.20.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "universal_spell-1.0.3-all.jar",
+      "sha512": "a38d85fc0b35286053d304e693a886047358496f6bfb9139352a270cce2235fbff177ea5e403af2ae845faa43b0c1113e8a8a0b7e28ded46aed0eb21758be838",
+      "size": 516920,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/universal_spell-1.0.3-all.jar"
+    },
+    {
+      "file": "unusual_delight-5.0.jar",
+      "sha512": "f590cd2e09c4947894d8f3374d84753efe18ecd557f6b40c91d50c6cd1fe3081042046ff0d2b5cf839ac00aaf03e7afb236fb7cbc1b3f5cc3e70c33042471c33",
+      "size": 1157888,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/unusual_delight-5.0.jar"
+    },
+    {
+      "file": "visual_keybinder-1.20.1 - 0.1.12.jar",
+      "sha512": "473ac10a236765c77fded59f2ba36686054e23efd122cba8c3d8a279c7dfc6743ad46aaa1f75463ee6f27a7ff34f655fc678f1f29235d2ed1da6f1d5b6f48dd0",
+      "size": 258438,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/visual_keybinder-1.20.1_-_0.1.12.jar"
+    },
+    {
+      "file": "vital_delight-4.0.0-forge-1.20.1.jar",
+      "sha512": "70f1dbed28f8c497ee9dc9efcb6d7700f751aa7f6f31b28d7224d475e5f5fb1029fadec82c2c87e266b9de9f02556d2f80ea40a5f96fac835075f49d9fb7c582",
+      "size": 32784,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/vital_delight-4.0.0-forge-1.20.1.jar"
+    },
+    {
+      "file": "vital_herbs-6.1.1-forge-1.20.1.jar",
+      "sha512": "db10135896ce2bf051b78d7c22858bd71e46f1ddcb6cadfd2b20f83196ee0e2a7ca63af77d8cf465ab52bc514260b8e115c9ade99ddbaeb75d23ee6fdb26a033",
+      "size": 3156248,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/vital_herbs-6.1.1-forge-1.20.1.jar"
+    },
+    {
+      "file": "voicechat-forge-1.20.1-2.6.21.jar",
+      "sha512": "46260be94d09abe48da66a80bc61b9f27bb5fad298519f136fc9eb41381115ad1eec101458bcfc7e295e0d79dc1a5ae84abdbac1d1bd53d88e2e23f9c6b17600",
+      "size": 4918879,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/voicechat-forge-1.20.1-2.6.21.jar"
+    },
+    {
+      "file": "walkietalkie-forge-1.20.1-1.3.0.jar",
+      "sha512": "1cd5a8a9d3912d99610d9321a76cc205d9136cc21afff47d21bc338436f2dea4bb41d0ee1f9dbe5890898df174231df951b96aa2e7702c0afe8b6df9f0c1d3df",
+      "size": 169451,
+      "url": "https://cdn.modrinth.com/data/yaRitiLw/versions/SSQlCOGW/walkietalkie-forge-1.20.1-1.3.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "waterframes-FORGE-mc1.20.1-v2.1.22.jar",
+      "sha512": "1c73baa126c3cd8361b7ad4de2a2e7b61d0b48d7fe382934a2e5c6a3451a92fa385ce8b25f5f56f266b862a31b1ca41b8899f6ef436f7b8c20de1315b0b55673",
+      "size": 255481,
+      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/v8wcp1KM/waterframes-FORGE-mc1.20.1-v2.1.22.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "watermedia-2.1.37.jar",
+      "sha512": "d2bdadbb352c415e04aecf130759949f1081f8f410a4019b3b885a4e05a6ce9f6144dfb7c707685dad0f9b26c04e4a26dff5c3897d057b96cf4cec1384a148bb",
+      "size": 37046674,
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/fB0LmHnR/watermedia-2.1.37.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "watermedia_youtube_plugin-2.1.2.jar",
+      "sha512": "9dd01e3768a10358d5262cd279227a622a7caf5fef67a66ba95d71b336403421cfd8c804b09c4bd0cc8fbac707ce1a403c69c8f46c62ae42534e801a2e235b86",
+      "size": 3830072,
+      "url": "https://cdn.modrinth.com/data/P0w3IrnX/versions/rDtJujm2/watermedia_youtube_plugin-2.1.2.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "watervision-FG-mc1.20.1-v0.1.0-alpha.jar",
+      "sha512": "84cf3786980b19684863021f2fdb25bf0614042ea82d6569cbf0bceaae3746c7f32d62c34d94a0b344c4eeaf0149126405d317ea9163dd3c246b6afd94d989ef",
+      "size": 82079,
+      "url": "https://cdn.modrinth.com/data/dGGbEGoV/versions/yE93Q2Ed/watervision-FG-mc1.20.1-v0.1.0-alpha.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "waystones-forge-1.20.1-14.1.21.jar",
+      "sha512": "3798eef2f81c2f6066d9dc2dc22bbe9d1c4b62d5aa494c592ffe67ee7f4fb8021361505b3c0b1358d4f9af27e50b1f12d29afb3b4b0b362b5ab227e8be171047",
+      "size": 536782,
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "xercapaint-1.20.1-2.0.0.jar",
+      "sha512": "77e5256bb270b1714185d6961b274f1929c0802577edc5add5a42aaab0c68bcaf30422e44745c36c2510c654b7e33e158a9349f103c733651ecafe5c468df507",
+      "size": 431716,
+      "url": "https://cdn.modrinth.com/data/YOs4tZea/versions/lK1v231e/xercapaint-1.20.1-2.0.0.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "xlpackets-forge-1.20.1-1.0.5.jar",
+      "sha512": "883209d58b178d9c3936fd1b16c0726c89970a62ea39536f2d32985c3c0d1c14e46d4a824db9cad7ea45201afa6b443e3120a8acbcec2e270b9220ae942bbf1b",
+      "size": 17337,
+      "url": "https://cdn.modrinth.com/data/SeCuopwJ/versions/dqaBUpHl/xlpackets-forge-1.20.1-1.0.5.jar",
+      "source": "modrinth"
+    },
+    {
+      "file": "youkaishomecoming-2.7.0.jar",
+      "sha512": "4e1bf29f6b5c4f8fe010dda65a4f811354cad3610d1ed07cdc4ef59df055698ea43dce51c160064493a2d19aaeee8574dbf6638837bb277d0552ab3b859e54b9",
+      "size": 6163253,
+      "source": "self",
+      "url": "https://github.com/AgnesGB/midiri-pack/releases/download/mods/youkaishomecoming-2.7.0.jar"
+    }
+  ]
+}
