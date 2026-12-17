@@ -1,0 +1,44 @@
+# Atualiza o que o launcher mostra, a cada ~10 min (o GitHub às vezes atrasa alguns minutos):
+#   - discord.json: mensagens do canal de novidades + links de TikTok/YouTube postados lá
+#   - tiktok.json:  vídeos mais recentes da conta do TikTok
+# Também dá pra rodar na hora: aba Actions → "Atualizar feed" → Run workflow.
+name: Atualizar feed
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: feed-sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # continue-on-error: se um falhar, o outro ainda atualiza
+      - name: Discord
+        continue-on-error: true
+        run: node scripts/discord-sync.mjs
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+      - name: TikTok
+        continue-on-error: true
+        run: node scripts/tiktok-sync.mjs
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_VAULT_KEY: ${{ secrets.TIKTOK_VAULT_KEY }}
+      # Só cria commit quando alguma coisa mudou de verdade
+      - name: Salvar
+        run: |
+          git config user.name "midiri-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A   # os scripts só mexem em discord.json, tiktok.json, tiktok.token.enc, images/ e covers/
+          git diff --cached --quiet || (git commit -m "Atualiza feed" && git push)
