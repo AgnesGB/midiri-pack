@@ -1,0 +1,26 @@
+{
+  "server": {
+    "name": "Midiri",
+    "address": ""
+  },
+  "social": {
+    "youtubeChannelId": "UCmEwm3qfcv1tWbETxCLuY8g",
+    "profiles": {
+      "youtube": "https://www.youtube.com/@midirismp",
+      "x": "https://x.com/midirismp",
+      "tiktok": "https://www.tiktok.com/@midirismp"
+    },
+    "posts": []
+  },
+  "posts": [
+    {
+      "id": "boas-vindas",
+      "title": "Os portões de Midiri estão abertos",
+      "date": "2026-12-17",
+      "author": "Admin",
+      "tag": "Anúncio",
+      "body": "Post de exemplo. Edite o server/news.json (ou use a aba Admin do launcher) para escrever as notícias do reino.\n\nCada linha em branco vira um novo parágrafo.",
+      "image": ""
+    }
+  ]
+}
