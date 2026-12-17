@@ -1,0 +1,7 @@
+{
+  "_comentario": "type news = cada mensagem vira crônica (e links de rede vão pros Arautos). type social = só pega links de TikTok/X/YouTube. tag = etiqueta que aparece na crônica.",
+  "limit": 30,
+  "channels": [
+    { "id": "1509027425202213006", "type": "news", "tag": "Novidades" }
+  ]
+}
