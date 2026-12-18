@@ -1,6 +1,45 @@
 {
   "posts": [
     {
+      "id": "discord-1583281018012442847",
+      "title": "Dia 15 e 16 foi o descanso merecido",
+      "body": "",
+      "date": "2026-12-18T00:33:30.633000+00:00",
+      "author": "O Unico Gibimba",
+      "tag": "Novidades",
+      "images": [],
+      "source": "discord"
+    },
+    {
+      "id": "discord-1583280991785582622",
+      "title": "Conflitos",
+      "body": "14 de Nyxium do Ano 8 da Era do Renascimento\n\n\"Em um dia de mais conflitos e também resolução de alguns deles, a presença de antigos aliados e agora desconexos com a idealização de Daeon fez muitos terem questionamentos\"\n\nTantos conflitos internos, tantas morais a serem questionadas, a que ponto tudo esta indo para a bravura no final?.. - Aquele que Observa",
+      "date": "2026-12-18T00:33:24.380000+00:00",
+      "author": "O Unico Gibimba",
+      "tag": "Novidades",
+      "images": [
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1583280991785582622-0.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1583280991785582622-1.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1583280991785582622-2.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1583280991785582622-3.png"
+      ],
+      "source": "discord"
+    },
+    {
+      "id": "discord-1583278289617690764",
+      "title": "O Desconhecido",
+      "body": "13 de Nyxium do Ano 8 da Era do Renascimento\n\n\"Após uma aula ensinando os princípios do vazio e com todos os eventos da Alvani e seu pensar sobre a Lua, uma criatura estranha apareceu no instituto de magnolia assustando quem estava la.\"\n\nOh seres estranhos que se permitem nascer e morrer no mundo de nosso senhor... - Aquele que Observa",
+      "date": "2026-12-18T00:22:40.133000+00:00",
+      "author": "O Unico Gibimba",
+      "tag": "Novidades",
+      "images": [
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1583278289617690764-0.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1583278289617690764-1.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1583278289617690764-2.png"
+      ],
+      "source": "discord"
+    },
+    {
       "id": "discord-1581731601052729457",
       "title": "Ebony.",
       "body": "12 de Nyxium do Ano 8 da Era do Renascimento\n\n\"Diante a presença do Deus dos Deuses, os aventureiros decidiram se reunir para pedir desculpas, porém sobre as palavras da Esperança, ou melhor, desesperança como dizem. Ele continuou recluso em sua morada.\"\n\nO SIlêncio dos conceitos diante a situação",
@@ -359,45 +398,6 @@
       "images": [
         "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1568250385288925394-0.png",
         "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1568250385288925394-1.png"
-      ],
-      "source": "discord"
-    },
-    {
-      "id": "discord-1568249319558217779",
-      "title": "A Probabilidade do Mundo",
-      "body": "2 de Vesperis do Ano 8 da Era do Renascimento\n\n\"Uma divindade que alguns ja conheciam finalmente deu as caras..\"\n\nAjudando-os com sorte em momentos que precisar e azar para momentos que precisar - Aquele que Observa",
-      "date": "2026-11-06T13:02:54.446000+00:00",
-      "author": "O Unico Gibimba",
-      "tag": "Novidades",
-      "images": [
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1568249319558217779-0.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1568249319558217779-1.png"
-      ],
-      "source": "discord"
-    },
-    {
-      "id": "discord-1566696439688466456",
-      "title": "Capitulo 1 - Mutação ✅",
-      "body": "Capitulo 2 - Esperança ✅\nCapitulo 3 - Bravura ⏳",
-      "date": "2026-11-02T06:12:19.034000+00:00",
-      "author": "O Unico Gibimba",
-      "tag": "Novidades",
-      "images": [],
-      "source": "discord"
-    },
-    {
-      "id": "discord-1566695870328471666",
-      "title": "Aos Mortos, Esperança",
-      "body": "1 de Vesperis do Ano 8 da Era do Renascimento\n\n\"Um dia de festividades e noticias, onde ao mundo se ergue um novo servo..\"\n\nO FIm do capitulo 2 deste Ato - Aquele que Observa",
-      "date": "2026-11-02T06:10:03.288000+00:00",
-      "author": "O Unico Gibimba",
-      "tag": "Novidades",
-      "images": [
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1566695870328471666-0.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1566695870328471666-1.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1566695870328471666-2.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1566695870328471666-3.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1566695870328471666-4.png"
       ],
       "source": "discord"
     }
