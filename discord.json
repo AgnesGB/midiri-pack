@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "discord-1584773943426809989",
+      "title": "Bravura",
+      "body": "20 de Nyxium do Ano 8 da Era do Renascimento\n\n\"O Quanto de Bravura você precisa ter para ter força o suficiente para prender aqueles que amam\"\n\nA Noite observa",
+      "date": "2026-12-22T03:25:51.789000+00:00",
+      "author": "O Unico Gibimba",
+      "tag": "Novidades",
+      "images": [
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584773943426809989-0.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584773943426809989-1.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584773943426809989-2.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584773943426809989-3.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584773943426809989-4.png"
+      ],
+      "source": "discord"
+    },
+    {
+      "id": "discord-1584772141587365981",
+      "title": "Reação Elemental",
+      "body": "19 de Nyxium do Ano 8 da Era do Renascimento\n\n\"Um dia repleto de situações, desde aulas para aprender reação elemental, aulas com a serva de Daeon, o ritualista aparecendo sob o pavilhão e o desaparecimento de mais um aventureiro pela penumbra\"\n\nA Noite observa",
+      "date": "2026-12-22T03:18:42.197000+00:00",
+      "author": "O Unico Gibimba",
+      "tag": "Novidades",
+      "images": [
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584772141587365981-0.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584772141587365981-1.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584772141587365981-2.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584772141587365981-3.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1584772141587365981-4.png"
+      ],
+      "source": "discord"
+    },
+    {
       "id": "discord-1583959532609212588",
       "title": "O Que esta acontecendo...",
       "body": "18 de Nyxium do Ano 8 da Era do Renascimento\n\n\"Com informações entregues pela Esperança, um tempo depois após um forte ritual de localização, encontraram onde o pequeno Aquila foi levado, tenho pena do que ele viu la\"\n\nA Noite observa",
@@ -375,34 +407,6 @@
         "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1569495296969408522-0.png",
         "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1569495296969408522-1.png",
         "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1569495296969408522-2.png"
-      ],
-      "source": "discord"
-    },
-    {
-      "id": "discord-1569494000828940358",
-      "title": "Evolução e Novas Decisões da Escola de Magia",
-      "body": "6 de Vesperis do Ano 8 da Era do Renascimento\n\n\"Após conflitos recentes com o reino da magia, a rainha marca uma reunião com os habitantes e próximos para tomar novas decisões, além disso, alguns ferreiros atingem seu ápice com ajuda do Deus da Honra...\"\n\nVeremos o que a bravura dos moradores do reino da magia pode afetar as coisas - Aquele que Observa",
-      "date": "2026-11-09T23:28:49.586000+00:00",
-      "author": "O Unico Gibimba",
-      "tag": "Novidades",
-      "images": [
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1569494000828940358-0.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1569494000828940358-1.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1569494000828940358-2.png"
-      ],
-      "source": "discord"
-    },
-    {
-      "id": "discord-1568251640379736094",
-      "title": "O Desejo da Morte",
-      "body": "5 de Vesperis do Ano 8 da Era do Renascimento\n\n\"O que dizer sobre a vontade de desejar e como a vontade de morrer andam lado a lado, talvez seja por isso, que aquilo seja considerado um pecado...\"\n\nSejam fortes - Aquele que Observa",
-      "date": "2026-11-06T13:12:07.773000+00:00",
-      "author": "O Unico Gibimba",
-      "tag": "Novidades",
-      "images": [
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1568251640379736094-0.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1568251640379736094-1.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1568251640379736094-2.png"
       ],
       "source": "discord"
     }
