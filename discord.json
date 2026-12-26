@@ -1,6 +1,43 @@
 {
   "posts": [
     {
+      "id": "discord-1586495220818649251",
+      "title": "Natal",
+      "body": "25 de Nyxium do Ano 8 da Era do Renascimento\n\n\"Um Feliz Natal a Todos\"\n\nA Noite Observa",
+      "date": "2026-12-26T21:25:36.299000+00:00",
+      "author": "O Unico Gibimba",
+      "tag": "Novidades",
+      "images": [
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1586495220818649251-0.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1586495220818649251-1.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1586495220818649251-2.png"
+      ],
+      "source": "discord"
+    },
+    {
+      "id": "discord-1586494732752912526",
+      "title": "Dia 24 de Nyxium os conceitos descansavam",
+      "body": "",
+      "date": "2026-12-26T21:23:39.935000+00:00",
+      "author": "O Unico Gibimba",
+      "tag": "Novidades",
+      "images": [],
+      "source": "discord"
+    },
+    {
+      "id": "discord-1586494571695841372",
+      "title": "Luto",
+      "body": "23 de Nyxium do Ano 8 da Era do Renascimento\n\n\"Uma pena toda esse sentimento de dor que fica após o sacrificio de alguém\"\n\nA Noite Observa",
+      "date": "2026-12-26T21:23:01.536000+00:00",
+      "author": "O Unico Gibimba",
+      "tag": "Novidades",
+      "images": [
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1586494571695841372-0.png",
+        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1586494571695841372-1.png"
+      ],
+      "source": "discord"
+    },
+    {
       "id": "discord-1585398475523362897",
       "title": "Bravura - Segunda Parte",
       "body": "22 de Nyxium do Ano 8 da Era do Renascimento\n\n\"Avançando a caminho da penumbra, o grupo seleto liderado pelo Deus do Conhecimento e o Semideus do Fogo partem para uma missão de resgate, que foi bem sucedida, graças a um ato de maior bravura que poderia ter vindo do Deus do Conhecimento\"\n\nOs Conceitos Lamentam e se entristecem com a pagina escrita",
@@ -369,45 +406,6 @@
         "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1571281259936616608-1.png",
         "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1571281259936616608-2.png",
         "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1571281259936616608-3.png"
-      ],
-      "source": "discord"
-    },
-    {
-      "id": "discord-1571044498690019473",
-      "title": "A Visão de Beleza",
-      "body": "12 de Vesperis do Ano 8 da Era do Renascimento\n\n\"Seguindo com o cronograma, evolução na base de Solene e no cair da noite, a aparição novamente daquele ser corrompido...\"\n\nO que é a verdadeira visão da beleza? - Aquele que Observa",
-      "date": "2026-11-14T06:09:57.083000+00:00",
-      "author": "O Unico Gibimba",
-      "tag": "Novidades",
-      "images": [
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1571044498690019473-0.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1571044498690019473-1.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1571044498690019473-2.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1571044498690019473-3.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1571044498690019473-4.png"
-      ],
-      "source": "discord"
-    },
-    {
-      "id": "discord-1570948056407474229",
-      "title": "10 e 11 de Vesperis do Ano 8 da Era do Renascimento, foi o descanso merecido",
-      "body": "",
-      "date": "2026-11-13T23:46:43.451000+00:00",
-      "author": "O Unico Gibimba",
-      "tag": "Novidades",
-      "images": [],
-      "source": "discord"
-    },
-    {
-      "id": "discord-1570947963339931678",
-      "title": "Professor Elfo",
-      "body": "9 de Vesperis do Ano 8 da Era do Renascimento\n\n\"Uma reunião é feita no reino da vida para decidir o que fazer diante de uma criatura presente nas terras, enquanto nas terras da magia, o professor de evocação segue seus ensinamentos...\"\n\nO maximo de conhecimento entregue a eles, esta fazendo um bom papel professor elfo. - Aquele que Observa",
-      "date": "2026-11-13T23:46:21.262000+00:00",
-      "author": "O Unico Gibimba",
-      "tag": "Novidades",
-      "images": [
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1570947963339931678-0.png",
-        "https://raw.githubusercontent.com/AgnesGB/midiri-pack/main/images/1570947963339931678-1.png"
       ],
       "source": "discord"
     }
